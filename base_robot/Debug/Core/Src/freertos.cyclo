@@ -1,0 +1,12 @@
+../Core/Src/freertos.c:100:6:init_tasks	5
+../Core/Src/freertos.c:127:13:task_pwm	5
+../Core/Src/freertos.c:144:13:task_sample_w	1
+../Core/Src/freertos.c:154:21:saturar	3
+../Core/Src/freertos.c:158:7:pi_controller	7
+../Core/Src/freertos.c:178:6:task_controle	5
+../Core/Src/freertos.c:242:6:task_captIR	6
+../Core/Src/freertos.c:278:6:task_vl53	5
+../Core/Src/freertos.c:309:7:getModeString	5
+../Core/Src/freertos.c:322:6:writeMode	1
+../Core/Src/freertos.c:327:6:task_EcranLCD	1
+../Core/Src/freertos.c:348:13:apply_collision_filter	7

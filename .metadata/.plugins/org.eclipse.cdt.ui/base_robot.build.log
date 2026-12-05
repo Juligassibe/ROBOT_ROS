@@ -1,0 +1,24 @@
+16:15:24 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:144:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  144 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:127:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  127 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 133352	    768	  60848	 194968	  2f998	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+
+16:15:24 Build Finished. 0 errors, 3 warnings. (took 463ms)
+
