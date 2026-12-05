@@ -56,6 +56,7 @@ typedef struct controller {
 #define TS_MS 		5
 #define TWO_PI  	2.0f*3.14159274f
 #define ALPHA_IIR	0.05f
+#define RANDOM_DEFAULT_SPEED 150
 
 /* USER CODE END PD */
 
@@ -345,42 +346,164 @@ void task_EcranLCD(void *pvParameters) {
 	}
 }
 
+typedef enum {
+	RAND_FORWARD = 0,
+	RAND_BACKWARD,
+	RAND_TURN
+} random_state_e;
+
+static uint32_t rand_next(void) {
+	static uint32_t rng_state = 0;
+	if (rng_state == 0) {
+		rng_state = (uint32_t)xTaskGetTickCount() ^ 0xA5A55A5Au;
+		if (rng_state == 0) {
+			rng_state = 1u;
+		}
+	}
+	rng_state ^= rng_state << 13;
+	rng_state ^= rng_state >> 17;
+	rng_state ^= rng_state << 5;
+	return rng_state;
+}
+
+static uint16_t ms_to_ctrl_ticks(uint32_t min_ms, uint32_t span_ms) {
+	uint32_t ms = min_ms + (span_ms > 0u ? (rand_next() % (span_ms + 1u)) : 0u);
+	return (uint16_t)(ms / TS_MS);
+}
+
+static void apply_random_navigation(int16_t *speedL_cmd, int16_t *speedR_cmd, uint8_t reset) {
+	static random_state_e state = RAND_FORWARD;
+	static uint16_t state_ticks = 0;
+	static int8_t turn_dir = 1; // +1: giro a la derecha, -1: giro a la izquierda
+
+	if (reset) {
+		state = RAND_FORWARD;
+		state_ticks = 0;
+		return;
+	}
+
+	const int16_t base_speed = (cmd_max_speed > 0) ? (int16_t)cmd_max_speed : RANDOM_DEFAULT_SPEED;
+	const uint8_t left_blocked  = (obstacles & COLISION_GAUCHE) != 0;
+	const uint8_t right_blocked = (obstacles & COLISION_DROITE) != 0;
+	const uint8_t front_blocked = left_blocked || right_blocked;
+	const uint8_t back_blocked  = (obstacles & COLISION_ARRIERE) != 0;
+
+	switch (state) {
+		case RAND_FORWARD:
+			if (front_blocked) {
+				if (left_blocked && !right_blocked) {
+					turn_dir = 1;
+				} else if (right_blocked && !left_blocked) {
+					turn_dir = -1;
+				} else {
+					turn_dir = (rand_next() & 1u) ? 1 : -1;
+				}
+
+				if (left_blocked && right_blocked && !back_blocked) {
+					state = RAND_BACKWARD;
+					state_ticks = ms_to_ctrl_ticks(350u, 0u);
+					*speedL_cmd = (int16_t)(-base_speed);
+					*speedR_cmd = (int16_t)(-base_speed);
+				} else {
+					state = RAND_TURN;
+					state_ticks = ms_to_ctrl_ticks(400u, 400u);
+					*speedL_cmd = (int16_t)(turn_dir * base_speed);
+					*speedR_cmd = (int16_t)(-turn_dir * base_speed);
+				}
+			} else {
+				if (state_ticks == 0) {
+					state_ticks = ms_to_ctrl_ticks(2000u, 2000u);
+				}
+				state_ticks--;
+				if (state_ticks == 0) {
+					turn_dir = (rand_next() & 1u) ? 1 : -1;
+					state = RAND_TURN;
+					state_ticks = ms_to_ctrl_ticks(250u, 350u);
+					*speedL_cmd = (int16_t)(turn_dir * base_speed);
+					*speedR_cmd = (int16_t)(-turn_dir * base_speed);
+				} else {
+					*speedL_cmd = base_speed;
+					*speedR_cmd = base_speed;
+				}
+			}
+			break;
+
+		case RAND_BACKWARD:
+			if (back_blocked || state_ticks == 0) {
+				state = RAND_TURN;
+				state_ticks = ms_to_ctrl_ticks(450u, 450u);
+				*speedL_cmd = (int16_t)(turn_dir * base_speed);
+				*speedR_cmd = (int16_t)(-turn_dir * base_speed);
+			} else {
+				state_ticks--;
+				*speedL_cmd = (int16_t)(-base_speed);
+				*speedR_cmd = (int16_t)(-base_speed);
+			}
+			break;
+
+		case RAND_TURN:
+		default:
+			if (state_ticks > 0) {
+				state_ticks--;
+				*speedL_cmd = (int16_t)(turn_dir * base_speed);
+				*speedR_cmd = (int16_t)(-turn_dir * base_speed);
+			} else if (front_blocked) {
+				*speedL_cmd = (int16_t)(turn_dir * base_speed);
+				*speedR_cmd = (int16_t)(-turn_dir * base_speed);
+			} else {
+				state = RAND_FORWARD;
+				state_ticks = ms_to_ctrl_ticks(2000u, 2000u);
+				*speedL_cmd = base_speed;
+				*speedR_cmd = base_speed;
+			}
+			break;
+	}
+}
+
 static void apply_collision_filter(int16_t *speedL_cmd, int16_t *speedR_cmd) {
+	if (mode == RANDOM) {
+		apply_random_navigation(speedL_cmd, speedR_cmd, 0u);
+		return;
+	}
+
+	// Reset de mouvements random quand on n'est pas au mode RANDOM pour ne pas reprendre un mouvement anterieur
+	apply_random_navigation(speedL_cmd, speedR_cmd, 1u);
+
     *speedL_cmd = cons_speedL;
     *speedR_cmd = cons_speedR;
 
     const uint8_t front_blocked = (obstacles & (COLISION_GAUCHE | COLISION_DROITE)) != 0;
     const uint8_t back_blocked  = (obstacles & COLISION_ARRIERE) != 0;
 
-    switch (cmd_dir) {
-        case DIR_FORWARD:
-        case DIR_FORLEFT:
-        case DIR_FORRIGHT:
-            if (front_blocked) {
-                *speedL_cmd = 0;
-                *speedR_cmd = 0;
-            }
-            break;
+	switch (cmd_dir) {
+		case DIR_FORWARD:
+		case DIR_FORLEFT:
+		case DIR_FORRIGHT:
+			if (front_blocked) {
+					*speedL_cmd = 0;
+					*speedR_cmd = 0;
+			}
+			break;
 
-        case DIR_BACKWARD:
-        case DIR_BACKLEFT:
-        case DIR_BACKRIGHT:
-            if (back_blocked) {
-                *speedL_cmd = 0;
-                *speedR_cmd = 0;
-            }
-            break;
+		case DIR_BACKWARD:
+		case DIR_BACKLEFT:
+		case DIR_BACKRIGHT:
+			if (back_blocked) {
+				*speedL_cmd = 0;
+				*speedR_cmd = 0;
+			}
+			break;
 
-        case DIR_LEFT:
-        case DIR_RIGHT:
-            break;
+		case DIR_LEFT:
+		case DIR_RIGHT:
+			break;
 
-        case DIR_STOP:
-        default:
-            *speedL_cmd = 0;
-            *speedR_cmd = 0;
-            break;
-    }
+		case DIR_STOP:
+		default:
+			*speedL_cmd = 0;
+			*speedR_cmd = 0;
+			break;
+	}
 }
 
 

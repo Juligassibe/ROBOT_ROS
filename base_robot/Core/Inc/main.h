@@ -152,6 +152,7 @@ extern volatile int16_t speedR;
 extern volatile int16_t cons_speedL;
 extern volatile int16_t cons_speedR;
 extern volatile modes_e mode;
+extern int32_t cmd_max_speed;
 extern volatile move_dir_e cmd_dir;
 extern volatile int stop_distances[3];
 extern volatile int32_t obstacles;

@@ -182,12 +182,13 @@ int main(void)
   }
   VL53L0X_startContinuous(0);
 
-  int a, b;
   groveLCD_begin(16,2,0); // !! cette fonction prend du temps
   HAL_Delay(100);
   groveLCD_setCursor(0,0);
-  //groveLCD_display();
-  /*a=5; b=2;
+  /*
+  groveLCD_display();
+  int a, b;
+  a=5; b=2;
 
   groveLCD_term_printf("%d+%d=%d",a,b,a+b);
   groveLCD_setCursor(0,0);
@@ -273,7 +274,7 @@ void microros_deallocate(void * pointer, void * state);
 void * microros_reallocate(void * pointer, size_t size, void * state);
 void * microros_zero_allocate(size_t number_of_elements, size_t size_of_element, void * state);
 
-static int32_t cmd_max_speed = 0;
+int32_t cmd_max_speed = 0;
 volatile move_dir_e cmd_dir = DIR_STOP;
 
 static void update_wheel_setpoints(void)
