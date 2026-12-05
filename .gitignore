@@ -1,0 +1,8 @@
+# Fichiers générés par colcon (workspace ROS2 de l'IHM)
+ihm_pc/pyqt_ihm_ros2_ws/build/
+ihm_pc/pyqt_ihm_ros2_ws/install/
+ihm_pc/pyqt_ihm_ros2_ws/log/
+
+# Python
+__pycache__/
+*.pyc

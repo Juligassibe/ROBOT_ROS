@@ -1,0 +1,22 @@
+# Service systemd : lance demarrer_robot.sh au démarrage du RPI
+# Installation : sudo cp ~/robot.service /etc/systemd/system/ && sudo systemctl daemon-reload && sudo systemctl enable robot
+
+[Unit]
+Description=Robot mobile : agent micro-ROS, caméra, tracking, suivi
+# attendre que le réseau soit connecté (ROS2 choisit ses interfaces réseau au démarrage)
+After=network-online.target
+Wants=network-online.target
+
+[Service]
+Type=simple
+User=rpi
+WorkingDirectory=/home/rpi
+# 20 s de marge pour que le wifi et la caméra soient prêts
+ExecStartPre=/bin/sleep 20
+ExecStart=/bin/bash /home/rpi/demarrer_robot.sh
+# si le script s'arrête sur une erreur, le relancer 5 s après
+Restart=on-failure
+RestartSec=5
+
+[Install]
+WantedBy=multi-user.target
