@@ -6,3 +6,7 @@ ihm_pc/pyqt_ihm_ros2_ws/log/
 # Python
 __pycache__/
 *.pyc
+
+.metadata/
+base_robot/Debug/
+
