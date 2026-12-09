@@ -515,3 +515,789 @@ Finished building: default.size.stdout
  
 Finished building: base_robot.list
  
+16:59:16 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/VL53L0X.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/VL53L0X.d" -MT"Core/Src/VL53L0X.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/VL53L0X.o"
+arm-none-eabi-gcc "../Core/Src/captDistIR.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/captDistIR.d" -MT"Core/Src/captDistIR.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/captDistIR.o"
+arm-none-eabi-gcc "../Core/Src/dma_transport.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/dma_transport.d" -MT"Core/Src/dma_transport.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/dma_transport.o"
+arm-none-eabi-gcc "../Core/Src/drv_gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/drv_gpio.d" -MT"Core/Src/drv_gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/drv_gpio.o"
+arm-none-eabi-gcc "../Core/Src/drv_i2c.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/drv_i2c.d" -MT"Core/Src/drv_i2c.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/drv_i2c.o"
+arm-none-eabi-gcc "../Core/Src/drv_uart.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/drv_uart.d" -MT"Core/Src/drv_uart.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/drv_uart.o"
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+arm-none-eabi-gcc "../Core/Src/groveLCD.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/groveLCD.d" -MT"Core/Src/groveLCD.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/groveLCD.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+arm-none-eabi-gcc "../Core/Src/motorCommand.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/motorCommand.d" -MT"Core/Src/motorCommand.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/motorCommand.o"
+arm-none-eabi-gcc "../Core/Src/quadEncoder.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/quadEncoder.d" -MT"Core/Src/quadEncoder.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/quadEncoder.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_hal_msp.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_hal_msp.d" -MT"Core/Src/stm32f4xx_hal_msp.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_hal_msp.o"
+arm-none-eabi-gcc "../Core/Src/stm32f4xx_it.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/stm32f4xx_it.d" -MT"Core/Src/stm32f4xx_it.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/stm32f4xx_it.o"
+arm-none-eabi-gcc "../Core/Src/systemclock.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/systemclock.d" -MT"Core/Src/systemclock.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/systemclock.o"
+arm-none-eabi-gcc "../Core/Src/util.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/util.d" -MT"Core/Src/util.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/util.o"
+../Core/Src/freertos.c:145:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  145 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:128:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  128 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+../Core/Src/groveLCD.c: In function 'groveLCD_test':
+../Core/Src/groveLCD.c:23:46: warning: pointer targets in passing argument 3 of 'i2c1_WriteRegBuffer' differ in signedness [-Wpointer-sign]
+   23 |   i2c1_WriteRegBuffer(RGB_ADDRESS, REG_RED,  tab, 1);
+      |                                              ^~~
+      |                                              |
+      |                                              int8_t * {aka signed char *}
+In file included from ../Core/Inc/main.h:95,
+                 from ../Core/Inc/groveLCD.h:10,
+                 from ../Core/Src/groveLCD.c:8:
+../Core/Inc/drv_i2c.h:23:73: note: expected 'uint8_t *' {aka 'unsigned char *'} but argument is of type 'int8_t *' {aka 'signed char *'}
+   23 | int i2c1_WriteRegBuffer(uint16_t addrSlave, uint8_t  regAddr,  uint8_t *data, int n_data);
+      |                                                                ~~~~~~~~~^~~~
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:207:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  207 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c:185:10: warning: unused variable 'b' [-Wunused-variable]
+  185 |   int a, b;
+      |          ^
+../Core/Src/main.c:185:7: warning: unused variable 'a' [-Wunused-variable]
+  185 |   int a, b;
+      |       ^
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:427:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  427 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:429:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  429 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:524:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  524 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+16:59:57 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:23:46 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:38:44 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:42:40 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:42:47 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:47:02 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/freertos.c:145:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  145 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:128:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  128 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+09:47:07 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:47:30 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    768	  60856	 196032	  2fdc0	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:49:54 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+09:49:57 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+09:51:31 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+09:51:37 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:00:26 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:145:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  145 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:128:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  128 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+10:00:31 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:29:23 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:29:26 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:49:43 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:50:15 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:51:24 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/quadEncoder.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/quadEncoder.d" -MT"Core/Src/quadEncoder.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/quadEncoder.o"
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+10:51:29 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+10:52:46 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/drv_gpio.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/drv_gpio.d" -MT"Core/Src/drv_gpio.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/drv_gpio.o"
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+10:52:51 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:00:19 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134608	    776	  60856	 196240	  2fe90	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:01:42 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:330:6: warning: 'task_EcranLCD' defined but not used [-Wunused-function]
+  330 | void task_EcranLCD(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/freertos.c:281:6: warning: 'task_vl53' defined but not used [-Wunused-function]
+  281 | void task_vl53(void *pvParameters) {
+      |      ^~~~~~~~~
+../Core/Src/freertos.c:245:6: warning: 'task_captIR' defined but not used [-Wunused-function]
+  245 | void task_captIR(void *pvParameters) {
+      |      ^~~~~~~~~~~
+../Core/Src/freertos.c:181:6: warning: 'task_controle' defined but not used [-Wunused-function]
+  181 | void task_controle(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:01:45 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:02:56 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:146:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  146 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:129:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  129 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:03:15 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:330:6: warning: 'task_EcranLCD' defined but not used [-Wunused-function]
+  330 | void task_EcranLCD(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/freertos.c:281:6: warning: 'task_vl53' defined but not used [-Wunused-function]
+  281 | void task_vl53(void *pvParameters) {
+      |      ^~~~~~~~~
+../Core/Src/freertos.c:245:6: warning: 'task_captIR' defined but not used [-Wunused-function]
+  245 | void task_captIR(void *pvParameters) {
+      |      ^~~~~~~~~~~
+../Core/Src/freertos.c:181:6: warning: 'task_controle' defined but not used [-Wunused-function]
+  181 | void task_controle(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:03:17 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:03:45 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:330:6: warning: 'task_EcranLCD' defined but not used [-Wunused-function]
+  330 | void task_EcranLCD(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/freertos.c:281:6: warning: 'task_vl53' defined but not used [-Wunused-function]
+  281 | void task_vl53(void *pvParameters) {
+      |      ^~~~~~~~~
+../Core/Src/freertos.c:245:6: warning: 'task_captIR' defined but not used [-Wunused-function]
+  245 | void task_captIR(void *pvParameters) {
+      |      ^~~~~~~~~~~
+../Core/Src/freertos.c:181:6: warning: 'task_controle' defined but not used [-Wunused-function]
+  181 | void task_controle(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:03:47 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:05:21 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:06:02 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:330:6: warning: 'task_EcranLCD' defined but not used [-Wunused-function]
+  330 | void task_EcranLCD(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+../Core/Src/freertos.c:281:6: warning: 'task_vl53' defined but not used [-Wunused-function]
+  281 | void task_vl53(void *pvParameters) {
+      |      ^~~~~~~~~
+../Core/Src/freertos.c:245:6: warning: 'task_captIR' defined but not used [-Wunused-function]
+  245 | void task_captIR(void *pvParameters) {
+      |      ^~~~~~~~~~~
+../Core/Src/freertos.c:181:6: warning: 'task_controle' defined but not used [-Wunused-function]
+  181 | void task_controle(void *pvParameters) {
+      |      ^~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:07:57 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 127880	    752	  60824	 189456	  2e410	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:08:22 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:147:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  147 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:130:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  130 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:09:26 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:147:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  147 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:130:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  130 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    780	  60848	 196036	  2fdc4	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:09:31 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    780	  60848	 196036	  2fdc4	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:11:19 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    780	  60848	 196036	  2fdc4	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:11:22 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    780	  60848	 196036	  2fdc4	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:13:23 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/main.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/main.d" -MT"Core/Src/main.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/main.o"
+../Core/Src/main.c: In function 'main':
+../Core/Src/main.c:208:11: warning: variable 'speed' set but not used [-Wunused-but-set-variable]
+  208 |   int16_t speed=0;
+      |           ^~~~~
+../Core/Src/main.c: In function 'microros_task':
+../Core/Src/main.c:428:22: warning: unused variable 'node_ops' [-Wunused-variable]
+  428 |   rcl_node_options_t node_ops = rcl_node_get_default_options();
+      |                      ^~~~~~~~
+../Core/Src/main.c:430:3: warning: ignoring return value of 'rcl_init_options_init' declared with attribute 'warn_unused_result' [-Wunused-result]
+  430 |   rcl_init_options_init(&init_options, allocator);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:431:3: warning: ignoring return value of 'rcl_init_options_set_domain_id' declared with attribute 'warn_unused_result' [-Wunused-result]
+  431 |   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
+      |   ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:525:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  525 |           rcl_publish(&pub_speedL, &speedL_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:526:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  526 |           rcl_publish(&pub_speedR, &speedR_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+../Core/Src/main.c:527:11: warning: ignoring return value of 'rcl_publish' declared with attribute 'warn_unused_result' [-Wunused-result]
+  527 |           rcl_publish(&pub_obstacle, &obstacle_msg, NULL);
+      |           ^~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    780	  60848	 196036	  2fdc4	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:16:23 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:147:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  147 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:130:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  130 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:24:23 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:29:44 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:147:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  147 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:130:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  130 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:30:04 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+11:32:47 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-gcc "../Core/Src/freertos.c" -mcpu=cortex-m4 -std=gnu11 -g3 -DDEBUG -DUSE_HAL_DRIVER -DSTM32F411xE -c -I../Core/Inc -I../Drivers/STM32F4xx_HAL_Driver/Inc -I"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros/microros_include" -I../Drivers/STM32F4xx_HAL_Driver/Inc/Legacy -I../Drivers/CMSIS/Device/ST/STM32F4xx/Include -I../Drivers/CMSIS/Include -I../Middlewares/Third_Party/FreeRTOS/Source/include -I../Middlewares/Third_Party/FreeRTOS/Source/CMSIS_RTOS_V2 -I../Middlewares/Third_Party/FreeRTOS/Source/portable/GCC/ARM_CM4F -O0 -ffunction-sections -fdata-sections -Wall -fstack-usage -fcyclomatic-complexity -MMD -MP -MF"Core/Src/freertos.d" -MT"Core/Src/freertos.o" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -o "Core/Src/freertos.o"
+../Core/Src/freertos.c:147:13: warning: 'task_sample_w' defined but not used [-Wunused-function]
+  147 | static void task_sample_w(void *pvParameters) {
+      |             ^~~~~~~~~~~~~
+../Core/Src/freertos.c:130:13: warning: 'task_pwm' defined but not used [-Wunused-function]
+  130 | static void task_pwm(void *pvParameters) {
+      |             ^~~~~~~~
+arm-none-eabi-gcc -o "base_robot.elf" @"objects.list"  -lmicroros -mcpu=cortex-m4 -T"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/STM32F411RETX_FLASH.ld" --specs=nosys.specs -Wl,-Map="base_robot.map" -Wl,--gc-sections -static -L"/home/juli/Documents/st/ENIB/SED/WORKSPACE_F411_uROS/base_robot/micro_ros_stm32cubemx_utils/microros_static_library/libmicroros" --specs=nano.specs -mfpu=fpv4-sp-d16 -mfloat-abi=hard -mthumb -u _printf_float -u _scanf_float -Wl,--start-group -lc -lm -Wl,--end-group
+/home/juli/Programas/ST/STM32CubeIDE/plugins/com.st.stm32cube.ide.mcu.externaltools.gnu-tools-for-stm32.14.3.rel1.linux64_1.0.100.202602081740/tools/bin/../lib/gcc/arm-none-eabi/14.3.1/../../../../arm-none-eabi/bin/ld: warning: base_robot.elf has a LOAD segment with RWX permissions
+Finished building target: base_robot.elf
+ 
+arm-none-eabi-size  base_robot.elf 
+arm-none-eabi-objdump -h -S base_robot.elf  > "base_robot.list"
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 
+Finished building: base_robot.list
+ 
+11:33:30 **** Incremental Build of configuration Debug for project base_robot ****
+make -j16 all 
+arm-none-eabi-size  base_robot.elf 
+   text	   data	    bss	    dec	    hex	filename
+ 134408	    776	  60856	 196040	  2fdc8	base_robot.elf
+Finished building: default.size.stdout
+ 

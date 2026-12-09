@@ -9,47 +9,47 @@ Idx Name          Size      VMA       LMA       File off  Algn
                   CONTENTS, ALLOC, LOAD, READONLY, CODE
   2 .rodata       000010c8  0801fc40  0801fc40  00020c40  2**3
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  3 .ARM.extab    00000000  08020d08  08020d08  000222f8  2**0
+  3 .ARM.extab    00000000  08020d08  08020d08  00022300  2**0
                   CONTENTS
   4 .ARM          00000008  08020d08  08020d08  00021d08  2**2
                   CONTENTS, ALLOC, LOAD, READONLY, DATA
-  5 .preinit_array 00000000  08020d10  08020d10  000222f8  2**0
+  5 .preinit_array 00000000  08020d10  08020d10  00022300  2**0
                   CONTENTS, ALLOC, LOAD, DATA
   6 .init_array   00000004  08020d10  08020d10  00021d10  2**2
                   CONTENTS, ALLOC, LOAD, DATA
   7 .fini_array   00000004  08020d14  08020d14  00021d14  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  8 .data         000002f8  20000000  08020d18  00022000  2**2
+  8 .data         00000300  20000000  08020d18  00022000  2**2
                   CONTENTS, ALLOC, LOAD, DATA
-  9 .bss          0000e7b8  200002f8  08021010  000222f8  2**3
+  9 .bss          0000e7b8  20000300  08021018  00022300  2**3
                   ALLOC
- 10 ._user_heap_stack 00000600  2000eab0  08021010  00022ab0  2**0
+ 10 ._user_heap_stack 00000600  2000eab8  08021018  00022ab8  2**0
                   ALLOC
- 11 .ARM.attributes 00000030  00000000  00000000  000222f8  2**0
+ 11 .ARM.attributes 00000030  00000000  00000000  00022300  2**0
                   CONTENTS, READONLY
- 12 .debug_info   000eb35b  00000000  00000000  00022328  2**0
+ 12 .debug_info   000eb34c  00000000  00000000  00022330  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 13 .debug_abbrev 000196e0  00000000  00000000  0010d683  2**0
+ 13 .debug_abbrev 000196e0  00000000  00000000  0010d67c  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 14 .debug_aranges 000045b8  00000000  00000000  00126d68  2**3
+ 14 .debug_aranges 000045b8  00000000  00000000  00126d60  2**3
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 15 .debug_rnglists 0000179e  00000000  00000000  0012b320  2**0
+ 15 .debug_rnglists 0000179e  00000000  00000000  0012b318  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 16 .debug_macro  000251b6  00000000  00000000  0012cabe  2**0
+ 16 .debug_macro  000251b6  00000000  00000000  0012cab6  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 17 .debug_line   00073cdc  00000000  00000000  00151c74  2**0
+ 17 .debug_line   00073cb3  00000000  00000000  00151c6c  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 18 .debug_str    000b97be  00000000  00000000  001c5950  2**0
+ 18 .debug_str    000b97bd  00000000  00000000  001c591f  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 19 .comment      0000009c  00000000  00000000  0027f10e  2**0
+ 19 .comment      0000009c  00000000  00000000  0027f0dc  2**0
                   CONTENTS, READONLY
- 20 .debug_frame  000116e0  00000000  00000000  0027f1ac  2**2
+ 20 .debug_frame  000116e0  00000000  00000000  0027f178  2**2
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 21 .debug_line_str 0000006e  00000000  00000000  0029088c  2**0
+ 21 .debug_line_str 0000006e  00000000  00000000  00290858  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 22 .debug_loc    00059861  00000000  00000000  002908fa  2**0
+ 22 .debug_loc    00059861  00000000  00000000  002908c6  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
- 23 .debug_ranges 00009fa8  00000000  00000000  002ea15b  2**0
+ 23 .debug_ranges 00009fa8  00000000  00000000  002ea127  2**0
                   CONTENTS, READONLY, DEBUGGING, OCTETS
 
 Disassembly of section .text:
@@ -66,7 +66,7 @@ Disassembly of section .text:
  80001b2:	2301      	movs	r3, #1
  80001b4:	7023      	strb	r3, [r4, #0]
  80001b6:	bd10      	pop	{r4, pc}
- 80001b8:	200002f8 	.word	0x200002f8
+ 80001b8:	20000300 	.word	0x20000300
  80001bc:	00000000 	.word	0x00000000
  80001c0:	0801fc28 	.word	0x0801fc28
 
@@ -79,7 +79,7 @@ Disassembly of section .text:
  80001ce:	f3af 8000 	nop.w
  80001d2:	bd08      	pop	{r3, pc}
  80001d4:	00000000 	.word	0x00000000
- 80001d8:	200002fc 	.word	0x200002fc
+ 80001d8:	20000304 	.word	0x20000304
  80001dc:	0801fc28 	.word	0x0801fc28
 
 080001e0 <strcmp>:
@@ -2246,7 +2246,7 @@ uint8_t VL53L0X_init( ){
  8001646:	3708      	adds	r7, #8
  8001648:	46bd      	mov	sp, r7
  800164a:	bd80      	pop	{r7, pc}
- 800164c:	20000314 	.word	0x20000314
+ 800164c:	2000031c 	.word	0x2000031c
 
 08001650 <VL53L0X_setSignalRateLimit>:
 // Setting a lower limit increases the potential range of the sensor but also
@@ -2497,8 +2497,8 @@ uint8_t VL53L0X_getSpadInfo(uint8_t * count, bool * type_is_aperture)
  800180e:	46bd      	mov	sp, r7
  8001810:	bd80      	pop	{r7, pc}
  8001812:	bf00      	nop
- 8001814:	20000316 	.word	0x20000316
- 8001818:	20000318 	.word	0x20000318
+ 8001814:	2000031e 	.word	0x2000031e
+ 8001818:	20000320 	.word	0x20000320
 
 0800181c <VL53L0X_startContinuous>:
 // often as possible); otherwise, continuous timed mode is used, with the given
@@ -2593,7 +2593,7 @@ void VL53L0X_startContinuous(uint32_t period_ms)
  800189e:	46bd      	mov	sp, r7
  80018a0:	bd80      	pop	{r7, pc}
  80018a2:	bf00      	nop
- 80018a4:	20000314 	.word	0x20000314
+ 80018a4:	2000031c 	.word	0x2000031c
 
 080018a8 <VL53L0X_readRangeContinuousMillimeters>:
   writeReg(0x00, 0x01);
@@ -2703,7 +2703,7 @@ void  captDistIR_Init(void)
 }
  8001924:	bf00      	nop
  8001926:	bd80      	pop	{r7, pc}
- 8001928:	2000031c 	.word	0x2000031c
+ 8001928:	20000324 	.word	0x20000324
  800192c:	40012000 	.word	0x40012000
 
 08001930 <captDistIR_Get>:
@@ -2789,8 +2789,8 @@ int  captDistIR_Get(int* tab)
  80019aa:	46bd      	mov	sp, r7
  80019ac:	bd80      	pop	{r7, pc}
  80019ae:	bf00      	nop
- 80019b0:	20000360 	.word	0x20000360
- 80019b4:	2000031c 	.word	0x2000031c
+ 80019b0:	20000368 	.word	0x20000368
+ 80019b4:	20000324 	.word	0x20000324
 
 080019b8 <pvPortMallocMicroROS>:
 static size_t xBlockAllocatedBit = 0;
@@ -3092,11 +3092,11 @@ uint32_t ulNewBASEPRI;
  8001b2e:	46bd      	mov	sp, r7
  8001b30:	bd80      	pop	{r7, pc}
  8001b32:	bf00      	nop
- 8001b34:	20004378 	.word	0x20004378
- 8001b38:	20004384 	.word	0x20004384
- 8001b3c:	2000437c 	.word	0x2000437c
- 8001b40:	20004370 	.word	0x20004370
- 8001b44:	20004380 	.word	0x20004380
+ 8001b34:	20004380 	.word	0x20004380
+ 8001b38:	2000438c 	.word	0x2000438c
+ 8001b3c:	20004384 	.word	0x20004384
+ 8001b40:	20004378 	.word	0x20004378
+ 8001b44:	20004388 	.word	0x20004388
 
 08001b48 <vPortFreeMicroROS>:
 /*-----------------------------------------------------------*/
@@ -3222,8 +3222,8 @@ BlockLink_t *pxLink;
  8001bf2:	3718      	adds	r7, #24
  8001bf4:	46bd      	mov	sp, r7
  8001bf6:	bd80      	pop	{r7, pc}
- 8001bf8:	20004384 	.word	0x20004384
- 8001bfc:	2000437c 	.word	0x2000437c
+ 8001bf8:	2000438c 	.word	0x2000438c
+ 8001bfc:	20004384 	.word	0x20004384
 
 08001c00 <getBlockSize>:
 /*-----------------------------------------------------------*/
@@ -3269,7 +3269,7 @@ size_t getBlockSize( void *pv )
  8001c30:	f85d 7b04 	ldr.w	r7, [sp], #4
  8001c34:	4770      	bx	lr
  8001c36:	bf00      	nop
- 8001c38:	20004384 	.word	0x20004384
+ 8001c38:	2000438c 	.word	0x2000438c
 
 08001c3c <pvPortReallocMicroROS>:
 /*-----------------------------------------------------------*/
@@ -3353,7 +3353,7 @@ void *pvPortReallocMicroROS( void *pv, size_t xWantedSize )
  8001ca6:	46bd      	mov	sp, r7
  8001ca8:	bd80      	pop	{r7, pc}
  8001caa:	bf00      	nop
- 8001cac:	20004384 	.word	0x20004384
+ 8001cac:	2000438c 	.word	0x2000438c
 
 08001cb0 <pvPortCallocMicroROS>:
 /*-----------------------------------------------------------*/
@@ -3537,12 +3537,12 @@ size_t xTotalHeapSize = configTOTAL_HEAP_SIZE;
  8001d9c:	46bd      	mov	sp, r7
  8001d9e:	f85d 7b04 	ldr.w	r7, [sp], #4
  8001da2:	4770      	bx	lr
- 8001da4:	20000370 	.word	0x20000370
- 8001da8:	20004370 	.word	0x20004370
- 8001dac:	20004378 	.word	0x20004378
- 8001db0:	20004380 	.word	0x20004380
- 8001db4:	2000437c 	.word	0x2000437c
- 8001db8:	20004384 	.word	0x20004384
+ 8001da4:	20000378 	.word	0x20000378
+ 8001da8:	20004378 	.word	0x20004378
+ 8001dac:	20004380 	.word	0x20004380
+ 8001db0:	20004388 	.word	0x20004388
+ 8001db4:	20004384 	.word	0x20004384
+ 8001db8:	2000438c 	.word	0x2000438c
 
 08001dbc <prvInsertBlockIntoFreeList>:
 /*-----------------------------------------------------------*/
@@ -3685,8 +3685,8 @@ uint8_t *puc;
  8001e60:	f85d 7b04 	ldr.w	r7, [sp], #4
  8001e64:	4770      	bx	lr
  8001e66:	bf00      	nop
- 8001e68:	20004370 	.word	0x20004370
- 8001e6c:	20004378 	.word	0x20004378
+ 8001e68:	20004378 	.word	0x20004378
+ 8001e6c:	20004380 	.word	0x20004380
 
 08001e70 <cubemx_transport_open>:
 #define UART_DMA_BUFFER_SIZE 2048
@@ -3716,7 +3716,7 @@ bool cubemx_transport_open(struct uxrCustomTransport * transport){
  8001e92:	46bd      	mov	sp, r7
  8001e94:	bd80      	pop	{r7, pc}
  8001e96:	bf00      	nop
- 8001e98:	20004388 	.word	0x20004388
+ 8001e98:	20004390 	.word	0x20004390
 
 08001e9c <cubemx_transport_close>:
 
@@ -3914,9 +3914,9 @@ __STATIC_FORCEINLINE void __disable_irq(void)
  8001fba:	46bd      	mov	sp, r7
  8001fbc:	bd80      	pop	{r7, pc}
  8001fbe:	bf00      	nop
- 8001fc0:	20004b8c 	.word	0x20004b8c
- 8001fc4:	20004b88 	.word	0x20004b88
- 8001fc8:	20004388 	.word	0x20004388
+ 8001fc0:	20004b94 	.word	0x20004b94
+ 8001fc4:	20004b90 	.word	0x20004b90
+ 8001fc8:	20004390 	.word	0x20004390
 
 08001fcc <MX_GPIO_Init>:
 #include "main.h"
@@ -4080,7 +4080,7 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
  80020da:	f5b3 5f00 	cmp.w	r3, #8192	@ 0x2000
  80020de:	dc16      	bgt.n	800210e <HAL_GPIO_EXTI_Callback+0x46>
  80020e0:	f5b3 6f80 	cmp.w	r3, #1024	@ 0x400
- 80020e4:	d00e      	beq.n	8002104 <HAL_GPIO_EXTI_Callback+0x3c>
+ 80020e4:	d00b      	beq.n	80020fe <HAL_GPIO_EXTI_Callback+0x36>
  80020e6:	f5b3 6f80 	cmp.w	r3, #1024	@ 0x400
  80020ea:	dc10      	bgt.n	800210e <HAL_GPIO_EXTI_Callback+0x46>
  80020ec:	2b08      	cmp	r3, #8
@@ -4088,7 +4088,7 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
  80020f0:	2b08      	cmp	r3, #8
  80020f2:	dc0c      	bgt.n	800210e <HAL_GPIO_EXTI_Callback+0x46>
  80020f4:	2b01      	cmp	r3, #1
- 80020f6:	d002      	beq.n	80020fe <HAL_GPIO_EXTI_Callback+0x36>
+ 80020f6:	d005      	beq.n	8002104 <HAL_GPIO_EXTI_Callback+0x3c>
  80020f8:	2b02      	cmp	r3, #2
  80020fa:	d00c      	beq.n	8002116 <HAL_GPIO_EXTI_Callback+0x4e>
 					break;
@@ -4186,7 +4186,7 @@ void MX_I2C1_Init(void)
 }
  800216c:	bf00      	nop
  800216e:	bd80      	pop	{r7, pc}
- 8002170:	20004b90 	.word	0x20004b90
+ 8002170:	20004b98 	.word	0x20004b98
  8002174:	40005400 	.word	0x40005400
  8002178:	00061a80 	.word	0x00061a80
 
@@ -4224,7 +4224,7 @@ int i2c1_WriteBuffer(uint16_t addrSlave, uint8_t *data, int n_data)
  80021a6:	46bd      	mov	sp, r7
  80021a8:	bd80      	pop	{r7, pc}
  80021aa:	bf00      	nop
- 80021ac:	20004b90 	.word	0x20004b90
+ 80021ac:	20004b98 	.word	0x20004b98
 
 080021b0 <i2c1_ReadRegBuffer>:
 }
@@ -4289,7 +4289,7 @@ int i2c1_ReadRegBuffer(uint16_t addrSlave, uint8_t  regAddr,  uint8_t *data, int
  800220a:	46bd      	mov	sp, r7
  800220c:	bd80      	pop	{r7, pc}
  800220e:	bf00      	nop
- 8002210:	20004b90 	.word	0x20004b90
+ 8002210:	20004b98 	.word	0x20004b98
 
 08002214 <i2c1_WriteRegBuffer>:
 
@@ -4339,7 +4339,7 @@ int i2c1_WriteRegBuffer(uint16_t addrSlave, uint8_t  regAddr,  uint8_t *data, in
  800225a:	3728      	adds	r7, #40	@ 0x28
  800225c:	46bd      	mov	sp, r7
  800225e:	bd80      	pop	{r7, pc}
- 8002260:	20004b90 	.word	0x20004b90
+ 8002260:	20004b98 	.word	0x20004b98
 
 08002264 <__io_putchar>:
 #define PUTCHAR_PROTOTYPE int fputc(int ch, FILE *f)
@@ -4365,7 +4365,7 @@ PUTCHAR_PROTOTYPE
  800227e:	3708      	adds	r7, #8
  8002280:	46bd      	mov	sp, r7
  8002282:	bd80      	pop	{r7, pc}
- 8002284:	20004c28 	.word	0x20004c28
+ 8002284:	20004c30 	.word	0x20004c30
 
 08002288 <MX_USART1_UART_Init>:
 
@@ -4420,7 +4420,7 @@ void MX_USART1_UART_Init(void)
  80022ce:	bf00      	nop
  80022d0:	bd80      	pop	{r7, pc}
  80022d2:	bf00      	nop
- 80022d4:	20004be4 	.word	0x20004be4
+ 80022d4:	20004bec 	.word	0x20004bec
  80022d8:	40011000 	.word	0x40011000
 
 080022dc <MX_USART2_UART_Init>:
@@ -4476,7 +4476,7 @@ void MX_USART2_UART_Init(void)
  8002322:	bf00      	nop
  8002324:	bd80      	pop	{r7, pc}
  8002326:	bf00      	nop
- 8002328:	20004c28 	.word	0x20004c28
+ 8002328:	20004c30 	.word	0x20004c30
  800232c:	40004400 	.word	0x40004400
 
 08002330 <MX_DMA_Init>:
@@ -4592,7 +4592,7 @@ void uart_receive_dma(UART_HandleTypeDef *huart) {
  80023e6:	46bd      	mov	sp, r7
  80023e8:	bd80      	pop	{r7, pc}
  80023ea:	bf00      	nop
- 80023ec:	20004dec 	.word	0x20004dec
+ 80023ec:	20004df4 	.word	0x20004df4
 
 080023f0 <HAL_UARTEx_RxEventCallback>:
 
@@ -4699,10 +4699,10 @@ void HAL_UARTEx_RxEventCallback(UART_HandleTypeDef *huart, uint16_t Size) {
  80024a0:	46bd      	mov	sp, r7
  80024a2:	bd80      	pop	{r7, pc}
  80024a4:	40004400 	.word	0x40004400
- 80024a8:	20004ded 	.word	0x20004ded
+ 80024a8:	20004df5 	.word	0x20004df5
  80024ac:	41351eb8 	.word	0x41351eb8
- 80024b0:	20004dec 	.word	0x20004dec
- 80024b4:	20004e3c 	.word	0x20004e3c
+ 80024b0:	20004df4 	.word	0x20004df4
+ 80024b4:	20004e44 	.word	0x20004e44
  80024b8:	e000ed04 	.word	0xe000ed04
 
 080024bc <init_tasks>:
@@ -4717,7 +4717,8 @@ void init_tasks(void) {
  80024c0:	af02      	add	r7, sp, #8
 	//xTaskCreate(task_pwm, ( const portCHAR * ) "task_pwm", 256 /* stack size */, NULL,  23, NULL);
 	//xTaskCreate(task_sample_w, ( const portCHAR * ) "task_speed", 256 /* stack size */, NULL,  20, NULL);
-	BaseType_t ret = xTaskCreate(task_controle, ( const portCHAR * ) "Controle", 192 /* stack size */, NULL,  26, NULL);
+
+	BaseType_t ret = xTaskCreate(task_controle, ( const portCHAR * ) "Controle", 192 , NULL,  26, NULL);
  80024c2:	2300      	movs	r3, #0
  80024c4:	9301      	str	r3, [sp, #4]
  80024c6:	231a      	movs	r3, #26
@@ -4739,7 +4740,7 @@ void init_tasks(void) {
  80024e2:	f01a fcd7 	bl	801ce94 <iprintf>
 	}
 
-	ret = xTaskCreate(task_captIR, ( const portCHAR * ) "Capteur IR", 128 /* stack size */, NULL,  21, NULL);
+	ret = xTaskCreate(task_captIR, ( const portCHAR * ) "Capteur IR", 128 , NULL,  21, NULL);
  80024e6:	2300      	movs	r3, #0
  80024e8:	9301      	str	r3, [sp, #4]
  80024ea:	2315      	movs	r3, #21
@@ -4761,7 +4762,7 @@ void init_tasks(void) {
  8002506:	f01a fcc5 	bl	801ce94 <iprintf>
 	}
 
-	ret = xTaskCreate(task_vl53, ( const portCHAR * ) "Capteur VL53", 192 /* stack size */, NULL,  21, NULL);
+	ret = xTaskCreate(task_vl53, ( const portCHAR * ) "Capteur VL53", 192 , NULL,  21, NULL);
  800250a:	2300      	movs	r3, #0
  800250c:	9301      	str	r3, [sp, #4]
  800250e:	2315      	movs	r3, #21
@@ -4782,7 +4783,7 @@ void init_tasks(void) {
  8002528:	4814      	ldr	r0, [pc, #80]	@ (800257c <init_tasks+0xc0>)
  800252a:	f01a fcb3 	bl	801ce94 <iprintf>
 	}
-	ret = xTaskCreate(task_EcranLCD, ( const portCHAR * ) "Ecran", 192 /* stack size */, NULL,  20, NULL);
+	ret = xTaskCreate(task_EcranLCD, ( const portCHAR * ) "Ecran", 192 , NULL,  20, NULL);
  800252e:	2300      	movs	r3, #0
  8002530:	9301      	str	r3, [sp, #4]
  8002532:	2314      	movs	r3, #20
@@ -4803,6 +4804,7 @@ void init_tasks(void) {
  800254c:	480e      	ldr	r0, [pc, #56]	@ (8002588 <init_tasks+0xcc>)
  800254e:	f01a fca1 	bl	801ce94 <iprintf>
 	}
+
 }
  8002552:	bf00      	nop
  8002554:	3708      	adds	r7, #8
@@ -5190,11 +5192,11 @@ void task_controle(void *pvParameters) {
  800288e:	bf00      	nop
  8002890:	3d0b7292 	.word	0x3d0b7292
  8002894:	3f9d9237 	.word	0x3f9d9237
- 8002898:	20004e10 	.word	0x20004e10
- 800289c:	20004e12 	.word	0x20004e12
+ 8002898:	20004e18 	.word	0x20004e18
+ 800289c:	20004e1a 	.word	0x20004e1a
  80028a0:	40020400 	.word	0x40020400
- 80028a4:	20004e0c 	.word	0x20004e0c
- 80028a8:	20004e0e 	.word	0x20004e0e
+ 80028a4:	20004e14 	.word	0x20004e14
+ 80028a8:	20004e16 	.word	0x20004e16
  80028ac:	42c80000 	.word	0x42c80000
 
 080028b0 <task_captIR>:
@@ -5383,13 +5385,13 @@ void task_captIR(void *pvParameters) {
  8002a12:	f00a fe65 	bl	800d6e0 <vTaskDelayUntil>
 		captDistIR_Get(distancesRaw);
  8002a16:	e75f      	b.n	80028d8 <task_captIR+0x28>
- 8002a18:	20004e14 	.word	0x20004e14
+ 8002a18:	20004e1c 	.word	0x20004e1c
  8002a1c:	3d4ccccd 	.word	0x3d4ccccd
  8002a20:	20000000 	.word	0x20000000
  8002a24:	0801fedc 	.word	0x0801fedc
- 8002a28:	20004e20 	.word	0x20004e20
+ 8002a28:	20004e28 	.word	0x20004e28
  8002a2c:	0801fee0 	.word	0x0801fee0
- 8002a30:	20004e40 	.word	0x20004e40
+ 8002a30:	20004e48 	.word	0x20004e48
  8002a34:	0801fee4 	.word	0x0801fee4
 
 08002a38 <task_vl53>:
@@ -5513,11 +5515,11 @@ void task_vl53(void *pvParameters) {
 	while (1) {
  8002b04:	e7a7      	b.n	8002a56 <task_vl53+0x1e>
  8002b06:	bf00      	nop
- 8002b08:	20004e34 	.word	0x20004e34
- 8002b0c:	20004e1c 	.word	0x20004e1c
+ 8002b08:	20004e3c 	.word	0x20004e3c
+ 8002b0c:	20004e24 	.word	0x20004e24
  8002b10:	20000000 	.word	0x20000000
- 8002b14:	20004e20 	.word	0x20004e20
- 8002b18:	20004e40 	.word	0x20004e40
+ 8002b14:	20004e28 	.word	0x20004e28
+ 8002b18:	20004e48 	.word	0x20004e48
 
 08002b1c <getModeString>:
 	}
@@ -5659,9 +5661,9 @@ void task_EcranLCD(void *pvParameters) {
  8002bfa:	bf00      	nop
  8002bfc:	e7de      	b.n	8002bbc <task_EcranLCD+0x38>
  8002bfe:	bf00      	nop
- 8002c00:	20004e1e 	.word	0x20004e1e
- 8002c04:	20004e34 	.word	0x20004e34
- 8002c08:	20004e38 	.word	0x20004e38
+ 8002c00:	20004e26 	.word	0x20004e26
+ 8002c04:	20004e3c 	.word	0x20004e3c
+ 8002c08:	20004e40 	.word	0x20004e40
 
 08002c0c <rand_next>:
 	RAND_FORWARD = 0,
@@ -5729,7 +5731,7 @@ static uint32_t rand_next(void) {
 }
  8002c68:	4618      	mov	r0, r3
  8002c6a:	bd80      	pop	{r7, pc}
- 8002c6c:	20004e24 	.word	0x20004e24
+ 8002c6c:	20004e2c 	.word	0x20004e2c
  8002c70:	a5a55a5a 	.word	0xa5a55a5a
 
 08002c74 <ms_to_ctrl_ticks>:
@@ -6137,10 +6139,10 @@ static void apply_random_navigation(int16_t *speedL_cmd, int16_t *speedR_cmd, ui
 			break;
  8002f44:	e05b      	b.n	8002ffe <apply_random_navigation+0x342>
  8002f46:	bf00      	nop
- 8002f48:	20004e28 	.word	0x20004e28
- 8002f4c:	20004e2a 	.word	0x20004e2a
- 8002f50:	20004e4c 	.word	0x20004e4c
- 8002f54:	20004e20 	.word	0x20004e20
+ 8002f48:	20004e30 	.word	0x20004e30
+ 8002f4c:	20004e32 	.word	0x20004e32
+ 8002f50:	20000010 	.word	0x20000010
+ 8002f54:	20004e28 	.word	0x20004e28
  8002f58:	2000000c 	.word	0x2000000c
 
 		case RAND_TURN:
@@ -6239,9 +6241,9 @@ static void apply_random_navigation(int16_t *speedL_cmd, int16_t *speedR_cmd, ui
  8002ffe:	3718      	adds	r7, #24
  8003000:	46bd      	mov	sp, r7
  8003002:	bd80      	pop	{r7, pc}
- 8003004:	20004e2a 	.word	0x20004e2a
+ 8003004:	20004e32 	.word	0x20004e32
  8003008:	2000000c 	.word	0x2000000c
- 800300c:	20004e28 	.word	0x20004e28
+ 800300c:	20004e30 	.word	0x20004e30
 
 08003010 <apply_collision_filter>:
 
@@ -6414,11 +6416,11 @@ static void apply_collision_filter(int16_t *speedL_cmd, int16_t *speedR_cmd) {
  800310e:	46bd      	mov	sp, r7
  8003110:	bd80      	pop	{r7, pc}
  8003112:	bf00      	nop
- 8003114:	20004e1e 	.word	0x20004e1e
- 8003118:	20004e10 	.word	0x20004e10
- 800311c:	20004e12 	.word	0x20004e12
- 8003120:	20004e20 	.word	0x20004e20
- 8003124:	2000000d 	.word	0x2000000d
+ 8003114:	20004e26 	.word	0x20004e26
+ 8003118:	20004e18 	.word	0x20004e18
+ 800311c:	20004e1a 	.word	0x20004e1a
+ 8003120:	20004e28 	.word	0x20004e28
+ 8003124:	20000014 	.word	0x20000014
  8003128:	01400001 	.word	0x01400001
 
 0800312c <i2c_send_byteS>:
@@ -6603,11 +6605,11 @@ void groveLCD_begin(uint8_t cols, uint8_t lines, uint8_t dotsize)
  800322e:	46bd      	mov	sp, r7
  8003230:	bd80      	pop	{r7, pc}
  8003232:	bf00      	nop
- 8003234:	20004e2c 	.word	0x20004e2c
- 8003238:	20004e2f 	.word	0x20004e2f
- 800323c:	20004e30 	.word	0x20004e30
- 8003240:	20004e2d 	.word	0x20004e2d
- 8003244:	20004e2e 	.word	0x20004e2e
+ 8003234:	20004e34 	.word	0x20004e34
+ 8003238:	20004e37 	.word	0x20004e37
+ 800323c:	20004e38 	.word	0x20004e38
+ 8003240:	20004e35 	.word	0x20004e35
+ 8003244:	20004e36 	.word	0x20004e36
 
 08003248 <groveLCD_setColorWhite>:
 //=================================================================
@@ -6711,7 +6713,7 @@ void groveLCD_display() {
  80032da:	bf00      	nop
  80032dc:	bd80      	pop	{r7, pc}
  80032de:	bf00      	nop
- 80032e0:	20004e2d 	.word	0x20004e2d
+ 80032e0:	20004e35 	.word	0x20004e35
 
 080032e4 <groveLCD_command>:
 //=================================================================
@@ -7571,22 +7573,22 @@ int main(void)
   while (1)
  8003930:	bf00      	nop
  8003932:	e7fd      	b.n	8003930 <main+0x194>
- 8003934:	20004c28 	.word	0x20004c28
+ 8003934:	20004c30 	.word	0x20004c30
  8003938:	0801fd10 	.word	0x0801fd10
  800393c:	0801fd18 	.word	0x0801fd18
  8003940:	0801fd24 	.word	0x0801fd24
- 8003944:	20004e44 	.word	0x20004e44
- 8003948:	20004e48 	.word	0x20004e48
+ 8003944:	20004e4c 	.word	0x20004e4c
+ 8003948:	20004e50 	.word	0x20004e50
  800394c:	0801fd3c 	.word	0x0801fd3c
  8003950:	08003d29 	.word	0x08003d29
- 8003954:	20004e34 	.word	0x20004e34
- 8003958:	20004e38 	.word	0x20004e38
- 800395c:	20004e3c 	.word	0x20004e3c
- 8003960:	20004e40 	.word	0x20004e40
+ 8003954:	20004e3c 	.word	0x20004e3c
+ 8003958:	20004e40 	.word	0x20004e40
+ 800395c:	20004e44 	.word	0x20004e44
+ 8003960:	20004e48 	.word	0x20004e48
 
 08003964 <update_wheel_setpoints>:
 
-int32_t cmd_max_speed = 0;
+int32_t cmd_max_speed = 50 * R;
 volatile move_dir_e cmd_dir = DIR_STOP;
 
 static void update_wheel_setpoints(void)
@@ -7809,10 +7811,10 @@ static void update_wheel_setpoints(void)
  8003b28:	46bd      	mov	sp, r7
  8003b2a:	f85d 7b04 	ldr.w	r7, [sp], #4
  8003b2e:	4770      	bx	lr
- 8003b30:	2000000d 	.word	0x2000000d
- 8003b34:	20004e4c 	.word	0x20004e4c
- 8003b38:	20004e10 	.word	0x20004e10
- 8003b3c:	20004e12 	.word	0x20004e12
+ 8003b30:	20000014 	.word	0x20000014
+ 8003b34:	20000010 	.word	0x20000010
+ 8003b38:	20004e18 	.word	0x20004e18
+ 8003b3c:	20004e1a 	.word	0x20004e1a
 
 08003b40 <speed_callback>:
 
@@ -7844,7 +7846,7 @@ void speed_callback(const void * msgin)
  8003b74:	46bd      	mov	sp, r7
  8003b76:	bd80      	pop	{r7, pc}
  8003b78:	41351eb8 	.word	0x41351eb8
- 8003b7c:	20004e4c 	.word	0x20004e4c
+ 8003b7c:	20000010 	.word	0x20000010
 
 08003b80 <move_callback>:
 
@@ -7977,7 +7979,7 @@ void move_callback(const void * msgin)
  8003c56:	3710      	adds	r7, #16
  8003c58:	46bd      	mov	sp, r7
  8003c5a:	bd80      	pop	{r7, pc}
- 8003c5c:	2000000d 	.word	0x2000000d
+ 8003c5c:	20000014 	.word	0x20000014
 
 08003c60 <mode_callback>:
 
@@ -8018,8 +8020,8 @@ void mode_callback(const void * msgin)
  8003c96:	3710      	adds	r7, #16
  8003c98:	46bd      	mov	sp, r7
  8003c9a:	bd80      	pop	{r7, pc}
- 8003c9c:	20004e1e 	.word	0x20004e1e
- 8003ca0:	20004e38 	.word	0x20004e38
+ 8003c9c:	20004e26 	.word	0x20004e26
+ 8003ca0:	20004e40 	.word	0x20004e40
 
 08003ca4 <stop_dist_callback>:
 
@@ -8195,7 +8197,7 @@ void microros_task(void *argument)
  8003dda:	f00b fb3f 	bl	800f45c <rcl_init_options_init>
   rcl_init_options_set_domain_id(&init_options, ROS_DOMAIN_ID);
  8003dde:	f107 03fc 	add.w	r3, r7, #252	@ 0xfc
- 8003de2:	210a      	movs	r1, #10
+ 8003de2:	2106      	movs	r1, #6
  8003de4:	4618      	mov	r0, r3
  8003de6:	f00b fc55 	bl	800f694 <rcl_init_options_set_domain_id>
 
@@ -8333,7 +8335,7 @@ void microros_task(void *argument)
  8003f0c:	08001ebd 	.word	0x08001ebd
  8003f10:	08001e9d 	.word	0x08001e9d
  8003f14:	08001e71 	.word	0x08001e71
- 8003f18:	20004be4 	.word	0x20004be4
+ 8003f18:	20004bec 	.word	0x20004bec
  8003f1c:	08004159 	.word	0x08004159
  8003f20:	0800419d 	.word	0x0800419d
  8003f24:	080041d5 	.word	0x080041d5
@@ -8409,7 +8411,7 @@ void microros_task(void *argument)
  8003fc2:	f8d7 3184 	ldr.w	r3, [r7, #388]	@ 0x184
  8003fc6:	2b00      	cmp	r3, #0
  8003fc8:	d004      	beq.n	8003fd4 <microros_task+0x2ac>
-  	printf("Error sub_node: %d\r\n", (int)rc);
+  	printf("Error sub_mode: %d\r\n", (int)rc);
  8003fca:	f8d7 1184 	ldr.w	r1, [r7, #388]	@ 0x184
  8003fce:	484a      	ldr	r0, [pc, #296]	@ (80040f8 <microros_task+0x3d0>)
  8003fd0:	f018 ff60 	bl	801ce94 <iprintf>
@@ -8554,9 +8556,9 @@ void microros_task(void *argument)
  800410c:	08003c61 	.word	0x08003c61
  8004110:	08003ca5 	.word	0x08003ca5
  8004114:	0801fe70 	.word	0x0801fe70
- 8004118:	20004e0c 	.word	0x20004e0c
- 800411c:	20004e0e 	.word	0x20004e0e
- 8004120:	20004e20 	.word	0x20004e20
+ 8004118:	20004e14 	.word	0x20004e14
+ 800411c:	20004e16 	.word	0x20004e16
+ 8004120:	20004e28 	.word	0x20004e28
  8004124:	00989680 	.word	0x00989680
 
 08004128 <HAL_TIM_PeriodElapsedCallback>:
@@ -8645,8 +8647,8 @@ void * microros_allocate(size_t size, void * state){
  800418e:	46bd      	mov	sp, r7
  8004190:	bd80      	pop	{r7, pc}
  8004192:	bf00      	nop
- 8004194:	20004e50 	.word	0x20004e50
- 8004198:	20004e54 	.word	0x20004e54
+ 8004194:	20004e54 	.word	0x20004e54
+ 8004198:	20004e58 	.word	0x20004e58
 
 0800419c <microros_deallocate>:
 
@@ -8682,7 +8684,7 @@ void microros_deallocate(void * pointer, void * state){
  80041ca:	46bd      	mov	sp, r7
  80041cc:	bd80      	pop	{r7, pc}
  80041ce:	bf00      	nop
- 80041d0:	20004e54 	.word	0x20004e54
+ 80041d0:	20004e58 	.word	0x20004e58
 
 080041d4 <microros_reallocate>:
 
@@ -8745,8 +8747,8 @@ void * microros_reallocate(void * pointer, size_t size, void * state){
  8004232:	46bd      	mov	sp, r7
  8004234:	bd80      	pop	{r7, pc}
  8004236:	bf00      	nop
- 8004238:	20004e50 	.word	0x20004e50
- 800423c:	20004e54 	.word	0x20004e54
+ 8004238:	20004e54 	.word	0x20004e54
+ 800423c:	20004e58 	.word	0x20004e58
 
 08004240 <microros_zero_allocate>:
 
@@ -8789,8 +8791,8 @@ void * microros_zero_allocate(size_t number_of_elements, size_t size_of_element,
  8004282:	46bd      	mov	sp, r7
  8004284:	bd80      	pop	{r7, pc}
  8004286:	bf00      	nop
- 8004288:	20004e50 	.word	0x20004e50
- 800428c:	20004e54 	.word	0x20004e54
+ 8004288:	20004e54 	.word	0x20004e54
+ 800428c:	20004e58 	.word	0x20004e58
 
 08004290 <UTILS_NanosecondsToTimespec>:
 #define NANOSECONDS_PER_SECOND     ( 1000000000LL )                                /**< Nanoseconds per second. */
@@ -9100,11 +9102,11 @@ void motorCommand_Init(void)
  80044ba:	46bd      	mov	sp, r7
  80044bc:	bd80      	pop	{r7, pc}
  80044be:	bf00      	nop
- 80044c0:	20000014 	.word	0x20000014
+ 80044c0:	2000001c 	.word	0x2000001c
  80044c4:	6b5fca6b 	.word	0x6b5fca6b
- 80044c8:	20004e58 	.word	0x20004e58
+ 80044c8:	20004e5c 	.word	0x20004e5c
  80044cc:	40000400 	.word	0x40000400
- 80044d0:	20004ea0 	.word	0x20004ea0
+ 80044d0:	20004ea4 	.word	0x20004ea4
  80044d4:	40020000 	.word	0x40020000
 
 080044d8 <motorLeft_SetDuty>:
@@ -9129,7 +9131,7 @@ void motorLeft_SetDuty(int duty)
  80044ec:	46bd      	mov	sp, r7
  80044ee:	f85d 7b04 	ldr.w	r7, [sp], #4
  80044f2:	4770      	bx	lr
- 80044f4:	20004e58 	.word	0x20004e58
+ 80044f4:	20004e5c 	.word	0x20004e5c
 
 080044f8 <motorRight_SetDuty>:
 //=================================================================
@@ -9152,7 +9154,7 @@ void motorRight_SetDuty(int duty)
  800450c:	46bd      	mov	sp, r7
  800450e:	f85d 7b04 	ldr.w	r7, [sp], #4
  8004512:	4770      	bx	lr
- 8004514:	20004e58 	.word	0x20004e58
+ 8004514:	20004e5c 	.word	0x20004e5c
 
 08004518 <quadEncoder_Init>:
 //================================================================
@@ -9168,97 +9170,97 @@ void quadEncoder_Init(void)
 	//--------------------------------------------------
 	// TIMER 2
 	//--------------------------------------------------
-	TimEncoderHandleLeft.Instance = TIM2;
+	TimEncoderHandleLeft.Instance = TIM1;
  800451e:	4b35      	ldr	r3, [pc, #212]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 8004520:	f04f 4280 	mov.w	r2, #1073741824	@ 0x40000000
- 8004524:	601a      	str	r2, [r3, #0]
+ 8004520:	4a35      	ldr	r2, [pc, #212]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 8004522:	601a      	str	r2, [r3, #0]
 	TimEncoderHandleLeft.Init.Prescaler = 0;
- 8004526:	4b33      	ldr	r3, [pc, #204]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 8004528:	2200      	movs	r2, #0
- 800452a:	605a      	str	r2, [r3, #4]
+ 8004524:	4b33      	ldr	r3, [pc, #204]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 8004526:	2200      	movs	r2, #0
+ 8004528:	605a      	str	r2, [r3, #4]
 	TimEncoderHandleLeft.Init.CounterMode = TIM_COUNTERMODE_UP;
- 800452c:	4b31      	ldr	r3, [pc, #196]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 800452e:	2200      	movs	r2, #0
- 8004530:	609a      	str	r2, [r3, #8]
+ 800452a:	4b32      	ldr	r3, [pc, #200]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 800452c:	2200      	movs	r2, #0
+ 800452e:	609a      	str	r2, [r3, #8]
 	TimEncoderHandleLeft.Init.Period = COUNT_PER_ROUND*4;
- 8004532:	4b30      	ldr	r3, [pc, #192]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 8004534:	f241 3288 	movw	r2, #5000	@ 0x1388
- 8004538:	60da      	str	r2, [r3, #12]
+ 8004530:	4b30      	ldr	r3, [pc, #192]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 8004532:	f241 3288 	movw	r2, #5000	@ 0x1388
+ 8004536:	60da      	str	r2, [r3, #12]
 	TimEncoderHandleLeft.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
- 800453a:	4b2e      	ldr	r3, [pc, #184]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 800453c:	2200      	movs	r2, #0
- 800453e:	611a      	str	r2, [r3, #16]
+ 8004538:	4b2e      	ldr	r3, [pc, #184]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 800453a:	2200      	movs	r2, #0
+ 800453c:	611a      	str	r2, [r3, #16]
 
 	sConfig.EncoderMode = TIM_ENCODERMODE_TI12;
- 8004540:	2303      	movs	r3, #3
- 8004542:	607b      	str	r3, [r7, #4]
+ 800453e:	2303      	movs	r3, #3
+ 8004540:	607b      	str	r3, [r7, #4]
 	sConfig.IC1Polarity = TIM_INPUTCHANNELPOLARITY_RISING;
- 8004544:	2300      	movs	r3, #0
- 8004546:	60bb      	str	r3, [r7, #8]
+ 8004542:	2300      	movs	r3, #0
+ 8004544:	60bb      	str	r3, [r7, #8]
 	sConfig.IC1Selection = TIM_ICSELECTION_DIRECTTI;
- 8004548:	2301      	movs	r3, #1
- 800454a:	60fb      	str	r3, [r7, #12]
+ 8004546:	2301      	movs	r3, #1
+ 8004548:	60fb      	str	r3, [r7, #12]
 	sConfig.IC1Prescaler = TIM_ICPSC_DIV4;
- 800454c:	2308      	movs	r3, #8
- 800454e:	613b      	str	r3, [r7, #16]
+ 800454a:	2308      	movs	r3, #8
+ 800454c:	613b      	str	r3, [r7, #16]
 	sConfig.IC1Filter = 0x0F;
- 8004550:	230f      	movs	r3, #15
- 8004552:	617b      	str	r3, [r7, #20]
+ 800454e:	230f      	movs	r3, #15
+ 8004550:	617b      	str	r3, [r7, #20]
 	sConfig.IC2Polarity = TIM_INPUTCHANNELPOLARITY_RISING;
- 8004554:	2300      	movs	r3, #0
- 8004556:	61bb      	str	r3, [r7, #24]
+ 8004552:	2300      	movs	r3, #0
+ 8004554:	61bb      	str	r3, [r7, #24]
 	sConfig.IC2Selection = TIM_ICSELECTION_DIRECTTI;//TIM_ICSELECTION_DIRECTTI; //TIM_TI1SELECTION_XORCOMBINATION
- 8004558:	2301      	movs	r3, #1
- 800455a:	61fb      	str	r3, [r7, #28]
+ 8004556:	2301      	movs	r3, #1
+ 8004558:	61fb      	str	r3, [r7, #28]
 	sConfig.IC2Prescaler = TIM_ICPSC_DIV4;
- 800455c:	2308      	movs	r3, #8
- 800455e:	623b      	str	r3, [r7, #32]
+ 800455a:	2308      	movs	r3, #8
+ 800455c:	623b      	str	r3, [r7, #32]
 	sConfig.IC2Filter = 0x0F;
- 8004560:	230f      	movs	r3, #15
- 8004562:	627b      	str	r3, [r7, #36]	@ 0x24
+ 800455e:	230f      	movs	r3, #15
+ 8004560:	627b      	str	r3, [r7, #36]	@ 0x24
 
 	HAL_TIM_Encoder_Init(&TimEncoderHandleLeft, &sConfig);
- 8004564:	1d3b      	adds	r3, r7, #4
- 8004566:	4619      	mov	r1, r3
- 8004568:	4822      	ldr	r0, [pc, #136]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 800456a:	f005 fdcf 	bl	800a10c <HAL_TIM_Encoder_Init>
+ 8004562:	1d3b      	adds	r3, r7, #4
+ 8004564:	4619      	mov	r1, r3
+ 8004566:	4823      	ldr	r0, [pc, #140]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 8004568:	f005 fdd0 	bl	800a10c <HAL_TIM_Encoder_Init>
 
 	__HAL_TIM_SetCounter(&TimEncoderHandleLeft, 0);
- 800456e:	4b21      	ldr	r3, [pc, #132]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 8004570:	681b      	ldr	r3, [r3, #0]
- 8004572:	2200      	movs	r2, #0
- 8004574:	625a      	str	r2, [r3, #36]	@ 0x24
+ 800456c:	4b21      	ldr	r3, [pc, #132]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 800456e:	681b      	ldr	r3, [r3, #0]
+ 8004570:	2200      	movs	r2, #0
+ 8004572:	625a      	str	r2, [r3, #36]	@ 0x24
 
 	HAL_TIM_Encoder_Start(&TimEncoderHandleLeft,TIM_CHANNEL_1);
- 8004576:	2100      	movs	r1, #0
- 8004578:	481e      	ldr	r0, [pc, #120]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 800457a:	f005 fe77 	bl	800a26c <HAL_TIM_Encoder_Start>
+ 8004574:	2100      	movs	r1, #0
+ 8004576:	481f      	ldr	r0, [pc, #124]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 8004578:	f005 fe78 	bl	800a26c <HAL_TIM_Encoder_Start>
 	HAL_TIM_Encoder_Start(&TimEncoderHandleLeft,TIM_CHANNEL_2);
- 800457e:	2104      	movs	r1, #4
- 8004580:	481c      	ldr	r0, [pc, #112]	@ (80045f4 <quadEncoder_Init+0xdc>)
- 8004582:	f005 fe73 	bl	800a26c <HAL_TIM_Encoder_Start>
+ 800457c:	2104      	movs	r1, #4
+ 800457e:	481d      	ldr	r0, [pc, #116]	@ (80045f4 <quadEncoder_Init+0xdc>)
+ 8004580:	f005 fe74 	bl	800a26c <HAL_TIM_Encoder_Start>
 
 	//--------------------------------------------------
 	// TIMER 1
 	//--------------------------------------------------
-	TimEncoderHandleRight.Instance = TIM1;
- 8004586:	4b1c      	ldr	r3, [pc, #112]	@ (80045f8 <quadEncoder_Init+0xe0>)
- 8004588:	4a1c      	ldr	r2, [pc, #112]	@ (80045fc <quadEncoder_Init+0xe4>)
+	TimEncoderHandleRight.Instance = TIM2;
+ 8004584:	4b1d      	ldr	r3, [pc, #116]	@ (80045fc <quadEncoder_Init+0xe4>)
+ 8004586:	f04f 4280 	mov.w	r2, #1073741824	@ 0x40000000
  800458a:	601a      	str	r2, [r3, #0]
 	TimEncoderHandleRight.Init.Prescaler = 0;
- 800458c:	4b1a      	ldr	r3, [pc, #104]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 800458c:	4b1b      	ldr	r3, [pc, #108]	@ (80045fc <quadEncoder_Init+0xe4>)
  800458e:	2200      	movs	r2, #0
  8004590:	605a      	str	r2, [r3, #4]
 	TimEncoderHandleRight.Init.CounterMode = TIM_COUNTERMODE_UP;
- 8004592:	4b19      	ldr	r3, [pc, #100]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 8004592:	4b1a      	ldr	r3, [pc, #104]	@ (80045fc <quadEncoder_Init+0xe4>)
  8004594:	2200      	movs	r2, #0
  8004596:	609a      	str	r2, [r3, #8]
 	TimEncoderHandleRight.Init.Period = COUNT_PER_ROUND*4;
- 8004598:	4b17      	ldr	r3, [pc, #92]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 8004598:	4b18      	ldr	r3, [pc, #96]	@ (80045fc <quadEncoder_Init+0xe4>)
  800459a:	f241 3288 	movw	r2, #5000	@ 0x1388
  800459e:	60da      	str	r2, [r3, #12]
 	TimEncoderHandleRight.Init.ClockDivision = TIM_CLOCKDIVISION_DIV1;
- 80045a0:	4b15      	ldr	r3, [pc, #84]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 80045a0:	4b16      	ldr	r3, [pc, #88]	@ (80045fc <quadEncoder_Init+0xe4>)
  80045a2:	2200      	movs	r2, #0
  80045a4:	611a      	str	r2, [r3, #16]
 
@@ -9293,31 +9295,31 @@ void quadEncoder_Init(void)
 	HAL_TIM_Encoder_Init(&TimEncoderHandleRight, &sConfig);
  80045ca:	1d3b      	adds	r3, r7, #4
  80045cc:	4619      	mov	r1, r3
- 80045ce:	480a      	ldr	r0, [pc, #40]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 80045ce:	480b      	ldr	r0, [pc, #44]	@ (80045fc <quadEncoder_Init+0xe4>)
  80045d0:	f005 fd9c 	bl	800a10c <HAL_TIM_Encoder_Init>
 
 	__HAL_TIM_SetCounter(&TimEncoderHandleRight, 0);
- 80045d4:	4b08      	ldr	r3, [pc, #32]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 80045d4:	4b09      	ldr	r3, [pc, #36]	@ (80045fc <quadEncoder_Init+0xe4>)
  80045d6:	681b      	ldr	r3, [r3, #0]
  80045d8:	2200      	movs	r2, #0
  80045da:	625a      	str	r2, [r3, #36]	@ 0x24
 
 	HAL_TIM_Encoder_Start(&TimEncoderHandleRight,TIM_CHANNEL_1);
  80045dc:	2100      	movs	r1, #0
- 80045de:	4806      	ldr	r0, [pc, #24]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 80045de:	4807      	ldr	r0, [pc, #28]	@ (80045fc <quadEncoder_Init+0xe4>)
  80045e0:	f005 fe44 	bl	800a26c <HAL_TIM_Encoder_Start>
 	HAL_TIM_Encoder_Start(&TimEncoderHandleRight,TIM_CHANNEL_2);
  80045e4:	2104      	movs	r1, #4
- 80045e6:	4804      	ldr	r0, [pc, #16]	@ (80045f8 <quadEncoder_Init+0xe0>)
+ 80045e6:	4805      	ldr	r0, [pc, #20]	@ (80045fc <quadEncoder_Init+0xe4>)
  80045e8:	f005 fe40 	bl	800a26c <HAL_TIM_Encoder_Start>
 }
  80045ec:	bf00      	nop
  80045ee:	3728      	adds	r7, #40	@ 0x28
  80045f0:	46bd      	mov	sp, r7
  80045f2:	bd80      	pop	{r7, pc}
- 80045f4:	20004ebc 	.word	0x20004ebc
- 80045f8:	20004f04 	.word	0x20004f04
- 80045fc:	40010000 	.word	0x40010000
+ 80045f4:	20004ec0 	.word	0x20004ec0
+ 80045f8:	40010000 	.word	0x40010000
+ 80045fc:	20004f08 	.word	0x20004f08
 
 08004600 <quadEncoder_PosCalcL>:
 //================================================================
@@ -9362,7 +9364,7 @@ AngPos[0] = (unsigned int)(((unsigned long)POSCNTcopy * COEFF)/1000); // 0 <= PO
  800463c:	f85d 7b04 	ldr.w	r7, [sp], #4
  8004640:	4770      	bx	lr
  8004642:	bf00      	nop
- 8004644:	20004ebc 	.word	0x20004ebc
+ 8004644:	20004ec0 	.word	0x20004ec0
  8004648:	10624dd3 	.word	0x10624dd3
 
 0800464c <quadEncoder_PosCalcR>:
@@ -9408,7 +9410,7 @@ AngPos[0] = (unsigned int)(((unsigned long)POSCNTcopy * COEFF)/1000); // 0 <= PO
  8004688:	f85d 7b04 	ldr.w	r7, [sp], #4
  800468c:	4770      	bx	lr
  800468e:	bf00      	nop
- 8004690:	20004f04 	.word	0x20004f04
+ 8004690:	20004f08 	.word	0x20004f08
  8004694:	10624dd3 	.word	0x10624dd3
 
 08004698 <quadEncoder_GetSpeedL>:
@@ -9504,8 +9506,8 @@ int16_t quadEncoder_GetSpeedL(void)
 }
  800472c:	4618      	mov	r0, r3
  800472e:	bd80      	pop	{r7, pc}
- 8004730:	20004f54 	.word	0x20004f54
- 8004734:	20004f5c 	.word	0x20004f5c
+ 8004730:	20004f58 	.word	0x20004f58
+ 8004734:	20004f60 	.word	0x20004f60
  8004738:	66673335 	.word	0x66673335
 
 0800473c <quadEncoder_GetSpeedR>:
@@ -9602,8 +9604,8 @@ int16_t quadEncoder_GetSpeedR(void)
 }
  80047d0:	4618      	mov	r0, r3
  80047d2:	bd80      	pop	{r7, pc}
- 80047d4:	20004f60 	.word	0x20004f60
- 80047d8:	20004f68 	.word	0x20004f68
+ 80047d4:	20004f64 	.word	0x20004f64
+ 80047d8:	20004f6c 	.word	0x20004f6c
  80047dc:	66673335 	.word	0x66673335
 
 080047e0 <quadEncoder_CallbackIndexL>:
@@ -9665,9 +9667,9 @@ void quadEncoder_CallbackIndexL()
  8004826:	bf00      	nop
  8004828:	bd80      	pop	{r7, pc}
  800482a:	bf00      	nop
- 800482c:	20004ebc 	.word	0x20004ebc
- 8004830:	20004f4c 	.word	0x20004f4c
- 8004834:	20004e44 	.word	0x20004e44
+ 800482c:	20004ec0 	.word	0x20004ec0
+ 8004830:	20004f50 	.word	0x20004f50
+ 8004834:	20004e4c 	.word	0x20004e4c
 
 08004838 <quadEncoder_CallbackIndexR>:
 //================================================================
@@ -9728,9 +9730,9 @@ void quadEncoder_CallbackIndexR()
  800487e:	bf00      	nop
  8004880:	bd80      	pop	{r7, pc}
  8004882:	bf00      	nop
- 8004884:	20004f04 	.word	0x20004f04
- 8004888:	20004f50 	.word	0x20004f50
- 800488c:	20004e48 	.word	0x20004e48
+ 8004884:	20004f08 	.word	0x20004f08
+ 8004888:	20004f54 	.word	0x20004f54
+ 800488c:	20004e50 	.word	0x20004e50
 
 08004890 <HAL_MspInit>:
 void HAL_Timer5_MspInit(void);
@@ -10777,14 +10779,14 @@ void HAL_UART_MspInit(UART_HandleTypeDef* huart)
  8004f18:	40023800 	.word	0x40023800
  8004f1c:	40020000 	.word	0x40020000
  8004f20:	40020400 	.word	0x40020400
- 8004f24:	20004c6c 	.word	0x20004c6c
+ 8004f24:	20004c74 	.word	0x20004c74
  8004f28:	40026440 	.word	0x40026440
- 8004f2c:	20004ccc 	.word	0x20004ccc
+ 8004f2c:	20004cd4 	.word	0x20004cd4
  8004f30:	400264b8 	.word	0x400264b8
  8004f34:	40004400 	.word	0x40004400
- 8004f38:	20004d2c 	.word	0x20004d2c
+ 8004f38:	20004d34 	.word	0x20004d34
  8004f3c:	40026088 	.word	0x40026088
- 8004f40:	20004d8c 	.word	0x20004d8c
+ 8004f40:	20004d94 	.word	0x20004d94
  8004f44:	400260a0 	.word	0x400260a0
 
 08004f48 <HAL_InitTick>:
@@ -10942,9 +10944,9 @@ HAL_StatusTypeDef HAL_InitTick(uint32_t TickPriority)
  800501a:	bf00      	nop
  800501c:	40023800 	.word	0x40023800
  8005020:	431bde83 	.word	0x431bde83
- 8005024:	20004f6c 	.word	0x20004f6c
+ 8005024:	20004f70 	.word	0x20004f70
  8005028:	40000800 	.word	0x40000800
- 800502c:	2000002c 	.word	0x2000002c
+ 800502c:	20000034 	.word	0x20000034
 
 08005030 <NMI_Handler>:
 extern TIM_HandleTypeDef htim4;
@@ -11044,7 +11046,7 @@ void DMA1_Stream5_IRQHandler(void)
  8005072:	bf00      	nop
  8005074:	bd80      	pop	{r7, pc}
  8005076:	bf00      	nop
- 8005078:	20004d2c 	.word	0x20004d2c
+ 8005078:	20004d34 	.word	0x20004d34
 
 0800507c <DMA1_Stream6_IRQHandler>:
 
@@ -11060,7 +11062,7 @@ void DMA1_Stream6_IRQHandler(void)
  8005086:	bf00      	nop
  8005088:	bd80      	pop	{r7, pc}
  800508a:	bf00      	nop
- 800508c:	20004d8c 	.word	0x20004d8c
+ 800508c:	20004d94 	.word	0x20004d94
 
 08005090 <TIM4_IRQHandler>:
 {
@@ -11078,7 +11080,7 @@ void TIM4_IRQHandler(void)
  800509a:	bf00      	nop
  800509c:	bd80      	pop	{r7, pc}
  800509e:	bf00      	nop
- 80050a0:	20004f6c 	.word	0x20004f6c
+ 80050a0:	20004f70 	.word	0x20004f70
 
 080050a4 <USART1_IRQHandler>:
 
@@ -11093,7 +11095,7 @@ void USART1_IRQHandler(void)
  80050ae:	bf00      	nop
  80050b0:	bd80      	pop	{r7, pc}
  80050b2:	bf00      	nop
- 80050b4:	20004be4 	.word	0x20004be4
+ 80050b4:	20004bec 	.word	0x20004bec
 
 080050b8 <USART2_IRQHandler>:
 
@@ -11108,7 +11110,7 @@ void USART2_IRQHandler(void)
  80050c2:	bf00      	nop
  80050c4:	bd80      	pop	{r7, pc}
  80050c6:	bf00      	nop
- 80050c8:	20004c28 	.word	0x20004c28
+ 80050c8:	20004c30 	.word	0x20004c30
 
 080050cc <DMA2_Stream2_IRQHandler>:
 
@@ -11123,7 +11125,7 @@ void DMA2_Stream2_IRQHandler(void)
  80050d6:	bf00      	nop
  80050d8:	bd80      	pop	{r7, pc}
  80050da:	bf00      	nop
- 80050dc:	20004c6c 	.word	0x20004c6c
+ 80050dc:	20004c74 	.word	0x20004c74
 
 080050e0 <DMA2_Stream7_IRQHandler>:
 
@@ -11138,7 +11140,7 @@ void DMA2_Stream7_IRQHandler(void)
  80050ea:	bf00      	nop
  80050ec:	bd80      	pop	{r7, pc}
  80050ee:	bf00      	nop
- 80050f0:	20004ccc 	.word	0x20004ccc
+ 80050f0:	20004cd4 	.word	0x20004cd4
 
 080050f4 <EXTI15_10_IRQHandler>:
 
@@ -11187,7 +11189,7 @@ void I2C1_EV_IRQHandler(void)
  800511e:	bf00      	nop
  8005120:	bd80      	pop	{r7, pc}
  8005122:	bf00      	nop
- 8005124:	20004b90 	.word	0x20004b90
+ 8005124:	20004b98 	.word	0x20004b98
 
 08005128 <I2C1_ER_IRQHandler>:
 
@@ -11202,7 +11204,7 @@ void I2C1_ER_IRQHandler(void)
  8005132:	bf00      	nop
  8005134:	bd80      	pop	{r7, pc}
  8005136:	bf00      	nop
- 8005138:	20004b90 	.word	0x20004b90
+ 8005138:	20004b98 	.word	0x20004b98
 
 0800513c <_getpid>:
 void initialise_monitor_handles()
@@ -11500,8 +11502,8 @@ void *_sbrk(ptrdiff_t incr)
  80052b6:	bd80      	pop	{r7, pc}
  80052b8:	20020000 	.word	0x20020000
  80052bc:	00000400 	.word	0x00000400
- 80052c0:	20004fb8 	.word	0x20004fb8
- 80052c4:	2000eab0 	.word	0x2000eab0
+ 80052c0:	20004fbc 	.word	0x20004fbc
+ 80052c4:	2000eab8 	.word	0x2000eab8
 
 080052c8 <SystemInit>:
   *         configuration.
@@ -11825,7 +11827,7 @@ void num2str(char *s, unsigned int number, unsigned int base, unsigned int size,
  80054bc:	f85d 7b04 	ldr.w	r7, [sp], #4
  80054c0:	4770      	bx	lr
  80054c2:	bf00      	nop
- 80054c4:	20000018 	.word	0x20000018
+ 80054c4:	20000020 	.word	0x20000020
 
 080054c8 <str2num>:
 
@@ -12313,13 +12315,13 @@ LoopFillZerobss:
   ldr r0, =_sdata
  80057b8:	20000000 	.word	0x20000000
   ldr r1, =_edata
- 80057bc:	200002f8 	.word	0x200002f8
+ 80057bc:	20000300 	.word	0x20000300
   ldr r2, =_sidata
  80057c0:	08020d18 	.word	0x08020d18
   ldr r2, =_sbss
- 80057c4:	200002f8 	.word	0x200002f8
+ 80057c4:	20000300 	.word	0x20000300
   ldr r4, =_ebss
- 80057c8:	2000eab0 	.word	0x2000eab0
+ 80057c8:	2000eab8 	.word	0x2000eab8
 
 080057cc <ADC_IRQHandler>:
  * @retval None       
@@ -12415,8 +12417,8 @@ __weak void HAL_IncTick(void)
  800582c:	f85d 7b04 	ldr.w	r7, [sp], #4
  8005830:	4770      	bx	lr
  8005832:	bf00      	nop
- 8005834:	20000030 	.word	0x20000030
- 8005838:	20004fbc 	.word	0x20004fbc
+ 8005834:	20000038 	.word	0x20000038
+ 8005838:	20004fc0 	.word	0x20004fc0
 
 0800583c <HAL_GetTick>:
   * @note This function is declared as __weak to be overwritten in case of other 
@@ -12436,7 +12438,7 @@ __weak uint32_t HAL_GetTick(void)
  8005848:	f85d 7b04 	ldr.w	r7, [sp], #4
  800584c:	4770      	bx	lr
  800584e:	bf00      	nop
- 8005850:	20004fbc 	.word	0x20004fbc
+ 8005850:	20004fc0 	.word	0x20004fc0
 
 08005854 <HAL_Delay>:
   *       implementations in user file.
@@ -12489,7 +12491,7 @@ __weak void HAL_Delay(uint32_t Delay)
  8005892:	46bd      	mov	sp, r7
  8005894:	bd80      	pop	{r7, pc}
  8005896:	bf00      	nop
- 8005898:	20000030 	.word	0x20000030
+ 8005898:	20000038 	.word	0x20000038
 
 0800589c <HAL_ADC_Init>:
   * @param  hadc: pointer to a ADC_HandleTypeDef structure that contains
@@ -14848,7 +14850,7 @@ void HAL_DMA_IRQHandler(DMA_HandleTypeDef *hdma)
  8006572:	4798      	blx	r3
  8006574:	e02c      	b.n	80065d0 <HAL_DMA_IRQHandler+0x2a0>
  8006576:	bf00      	nop
- 8006578:	20000014 	.word	0x20000014
+ 8006578:	2000001c 	.word	0x2000001c
  800657c:	1b4e81b5 	.word	0x1b4e81b5
           }
         }
@@ -22257,7 +22259,7 @@ static void I2C_DMAAbort(DMA_HandleTypeDef *hdma)
  800903e:	46bd      	mov	sp, r7
  8009040:	bd80      	pop	{r7, pc}
  8009042:	bf00      	nop
- 8009044:	20000014 	.word	0x20000014
+ 8009044:	2000001c 	.word	0x2000001c
  8009048:	14f8b589 	.word	0x14f8b589
 
 0800904c <I2C_WaitOnFlagUntilTimeout>:
@@ -22786,7 +22788,7 @@ static HAL_StatusTypeDef I2C_WaitOnSTOPRequestThroughIT(I2C_HandleTypeDef *hi2c)
  8009350:	46bd      	mov	sp, r7
  8009352:	f85d 7b04 	ldr.w	r7, [sp], #4
  8009356:	4770      	bx	lr
- 8009358:	20000014 	.word	0x20000014
+ 8009358:	2000001c 	.word	0x2000001c
  800935c:	14f8b589 	.word	0x14f8b589
 
 08009360 <I2C_WaitOnRXNEFlagUntilTimeout>:
@@ -24254,8 +24256,8 @@ HAL_StatusTypeDef HAL_RCC_ClockConfig(RCC_ClkInitTypeDef  *RCC_ClkInitStruct, ui
  8009b48:	40023c00 	.word	0x40023c00
  8009b4c:	40023800 	.word	0x40023800
  8009b50:	0801fee8 	.word	0x0801fee8
- 8009b54:	20000014 	.word	0x20000014
- 8009b58:	2000002c 	.word	0x2000002c
+ 8009b54:	2000001c 	.word	0x2000001c
+ 8009b58:	20000034 	.word	0x20000034
 
 08009b5c <HAL_RCC_GetSysClockFreq>:
   *
@@ -24529,7 +24531,7 @@ uint32_t HAL_RCC_GetHCLKFreq(void)
  8009d74:	f85d 7b04 	ldr.w	r7, [sp], #4
  8009d78:	4770      	bx	lr
  8009d7a:	bf00      	nop
- 8009d7c:	20000014 	.word	0x20000014
+ 8009d7c:	2000001c 	.word	0x2000001c
 
 08009d80 <HAL_RCC_GetPCLK1Freq>:
   * @note   Each time PCLK1 changes, this function must be called to update the
@@ -31108,7 +31110,7 @@ osStatus_t osKernelInitialize (void) {
  800c448:	f85d 7b04 	ldr.w	r7, [sp], #4
  800c44c:	4770      	bx	lr
  800c44e:	bf00      	nop
- 800c450:	20004fc0 	.word	0x20004fc0
+ 800c450:	20004fc4 	.word	0x20004fc4
 
 0800c454 <osKernelStart>:
   }
@@ -31171,7 +31173,7 @@ osStatus_t osKernelStart (void) {
  800c496:	46bd      	mov	sp, r7
  800c498:	bd80      	pop	{r7, pc}
  800c49a:	bf00      	nop
- 800c49c:	20004fc0 	.word	0x20004fc0
+ 800c49c:	20004fc4 	.word	0x20004fc4
 
 0800c4a0 <osDelay>:
   /* Return flags before clearing */
@@ -31259,8 +31261,8 @@ __WEAK void vApplicationGetIdleTaskMemory (StaticTask_t **ppxIdleTaskTCBBuffer, 
  800c4fc:	f85d 7b04 	ldr.w	r7, [sp], #4
  800c500:	4770      	bx	lr
  800c502:	bf00      	nop
- 800c504:	20004fc4 	.word	0x20004fc4
- 800c508:	2000506c 	.word	0x2000506c
+ 800c504:	20004fc8 	.word	0x20004fc8
+ 800c508:	20005070 	.word	0x20005070
 
 0800c50c <vApplicationGetTimerTaskMemory>:
 
@@ -31297,8 +31299,8 @@ __WEAK void vApplicationGetTimerTaskMemory (StaticTask_t **ppxTimerTaskTCBBuffer
  800c530:	46bd      	mov	sp, r7
  800c532:	f85d 7b04 	ldr.w	r7, [sp], #4
  800c536:	4770      	bx	lr
- 800c538:	2000526c 	.word	0x2000526c
- 800c53c:	20005314 	.word	0x20005314
+ 800c538:	20005270 	.word	0x20005270
+ 800c53c:	20005318 	.word	0x20005318
 
 0800c540 <vListInitialise>:
 /*-----------------------------------------------------------
@@ -33956,7 +33958,7 @@ BaseType_t xReturn;
  800d2f0:	f85d 7b04 	ldr.w	r7, [sp], #4
  800d2f4:	4770      	bx	lr
  800d2f6:	bf00      	nop
- 800d2f8:	20005714 	.word	0x20005714
+ 800d2f8:	20005718 	.word	0x20005718
 
 0800d2fc <vQueueWaitForMessageRestricted>:
 /*-----------------------------------------------------------*/
@@ -34550,9 +34552,9 @@ BaseType_t xReturn;
  800d5ee:	46bd      	mov	sp, r7
  800d5f0:	bd80      	pop	{r7, pc}
  800d5f2:	bf00      	nop
- 800d5f4:	20009fa0 	.word	0x20009fa0
- 800d5f8:	2000a008 	.word	0x2000a008
- 800d5fc:	2000a070 	.word	0x2000a070
+ 800d5f4:	20009fa8 	.word	0x20009fa8
+ 800d5f8:	2000a010 	.word	0x2000a010
+ 800d5fc:	2000a078 	.word	0x2000a078
 
 0800d600 <prvAddNewTaskToReadyList>:
 /*-----------------------------------------------------------*/
@@ -34711,12 +34713,12 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
  800d6be:	46bd      	mov	sp, r7
  800d6c0:	bd80      	pop	{r7, pc}
  800d6c2:	bf00      	nop
- 800d6c4:	20005c28 	.word	0x20005c28
- 800d6c8:	20005754 	.word	0x20005754
- 800d6cc:	20005c34 	.word	0x20005c34
- 800d6d0:	20005c44 	.word	0x20005c44
- 800d6d4:	20005c30 	.word	0x20005c30
- 800d6d8:	20005758 	.word	0x20005758
+ 800d6c4:	20005c2c 	.word	0x20005c2c
+ 800d6c8:	20005758 	.word	0x20005758
+ 800d6cc:	20005c38 	.word	0x20005c38
+ 800d6d0:	20005c48 	.word	0x20005c48
+ 800d6d4:	20005c34 	.word	0x20005c34
+ 800d6d8:	2000575c 	.word	0x2000575c
  800d6dc:	e000ed04 	.word	0xe000ed04
 
 0800d6e0 <vTaskDelayUntil>:
@@ -34901,8 +34903,8 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
  800d7ce:	3728      	adds	r7, #40	@ 0x28
  800d7d0:	46bd      	mov	sp, r7
  800d7d2:	bd80      	pop	{r7, pc}
- 800d7d4:	20005c50 	.word	0x20005c50
- 800d7d8:	20005c2c 	.word	0x20005c2c
+ 800d7d4:	20005c54 	.word	0x20005c54
+ 800d7d8:	20005c30 	.word	0x20005c30
  800d7dc:	e000ed04 	.word	0xe000ed04
 
 0800d7e0 <vTaskDelay>:
@@ -34983,7 +34985,7 @@ static void prvAddNewTaskToReadyList( TCB_t *pxNewTCB )
  800d83e:	46bd      	mov	sp, r7
  800d840:	bd80      	pop	{r7, pc}
  800d842:	bf00      	nop
- 800d844:	20005c50 	.word	0x20005c50
+ 800d844:	20005c54 	.word	0x20005c54
  800d848:	e000ed04 	.word	0xe000ed04
 
 0800d84c <vTaskStartScheduler>:
@@ -35145,12 +35147,12 @@ BaseType_t xReturn;
  800d90a:	bd80      	pop	{r7, pc}
  800d90c:	0801fe84 	.word	0x0801fe84
  800d910:	0800dfad 	.word	0x0800dfad
- 800d914:	20005c4c 	.word	0x20005c4c
- 800d918:	20005754 	.word	0x20005754
- 800d91c:	200002a8 	.word	0x200002a8
- 800d920:	20005c48 	.word	0x20005c48
- 800d924:	20005c34 	.word	0x20005c34
- 800d928:	20005c2c 	.word	0x20005c2c
+ 800d914:	20005c50 	.word	0x20005c50
+ 800d918:	20005758 	.word	0x20005758
+ 800d91c:	200002b0 	.word	0x200002b0
+ 800d920:	20005c4c 	.word	0x20005c4c
+ 800d924:	20005c38 	.word	0x20005c38
+ 800d928:	20005c30 	.word	0x20005c30
 
 0800d92c <vTaskSuspendAll>:
 	vPortEndScheduler();
@@ -35181,7 +35183,7 @@ void vTaskSuspendAll( void )
  800d93c:	46bd      	mov	sp, r7
  800d93e:	f85d 7b04 	ldr.w	r7, [sp], #4
  800d942:	4770      	bx	lr
- 800d944:	20005c50 	.word	0x20005c50
+ 800d944:	20005c54 	.word	0x20005c54
 
 0800d948 <xTaskResumeAll>:
 
@@ -35409,14 +35411,14 @@ BaseType_t xAlreadyYielded = pdFALSE;
  800da5a:	3710      	adds	r7, #16
  800da5c:	46bd      	mov	sp, r7
  800da5e:	bd80      	pop	{r7, pc}
- 800da60:	20005c50 	.word	0x20005c50
- 800da64:	20005c28 	.word	0x20005c28
- 800da68:	20005be8 	.word	0x20005be8
- 800da6c:	20005c30 	.word	0x20005c30
- 800da70:	20005758 	.word	0x20005758
- 800da74:	20005754 	.word	0x20005754
- 800da78:	20005c3c 	.word	0x20005c3c
- 800da7c:	20005c38 	.word	0x20005c38
+ 800da60:	20005c54 	.word	0x20005c54
+ 800da64:	20005c2c 	.word	0x20005c2c
+ 800da68:	20005bec 	.word	0x20005bec
+ 800da6c:	20005c34 	.word	0x20005c34
+ 800da70:	2000575c 	.word	0x2000575c
+ 800da74:	20005758 	.word	0x20005758
+ 800da78:	20005c40 	.word	0x20005c40
+ 800da7c:	20005c3c 	.word	0x20005c3c
  800da80:	e000ed04 	.word	0xe000ed04
 
 0800da84 <xTaskGetTickCount>:
@@ -35448,7 +35450,7 @@ TickType_t xTicks;
  800da98:	f85d 7b04 	ldr.w	r7, [sp], #4
  800da9c:	4770      	bx	lr
  800da9e:	bf00      	nop
- 800daa0:	20005c2c 	.word	0x20005c2c
+ 800daa0:	20005c30 	.word	0x20005c30
 
 0800daa4 <xTaskIncrementTick>:
 
@@ -35723,17 +35725,17 @@ BaseType_t xSwitchRequired = pdFALSE;
  800dbe6:	3718      	adds	r7, #24
  800dbe8:	46bd      	mov	sp, r7
  800dbea:	bd80      	pop	{r7, pc}
- 800dbec:	20005c50 	.word	0x20005c50
- 800dbf0:	20005c2c 	.word	0x20005c2c
- 800dbf4:	20005be0 	.word	0x20005be0
- 800dbf8:	20005be4 	.word	0x20005be4
- 800dbfc:	20005c40 	.word	0x20005c40
- 800dc00:	20005c48 	.word	0x20005c48
- 800dc04:	20005c30 	.word	0x20005c30
- 800dc08:	20005758 	.word	0x20005758
- 800dc0c:	20005754 	.word	0x20005754
- 800dc10:	20005c3c 	.word	0x20005c3c
- 800dc14:	20005c38 	.word	0x20005c38
+ 800dbec:	20005c54 	.word	0x20005c54
+ 800dbf0:	20005c30 	.word	0x20005c30
+ 800dbf4:	20005be4 	.word	0x20005be4
+ 800dbf8:	20005be8 	.word	0x20005be8
+ 800dbfc:	20005c44 	.word	0x20005c44
+ 800dc00:	20005c4c 	.word	0x20005c4c
+ 800dc04:	20005c34 	.word	0x20005c34
+ 800dc08:	2000575c 	.word	0x2000575c
+ 800dc0c:	20005758 	.word	0x20005758
+ 800dc10:	20005c40 	.word	0x20005c40
+ 800dc14:	20005c3c 	.word	0x20005c3c
 
 0800dc18 <vTaskSwitchContext>:
 
@@ -35844,12 +35846,12 @@ void vTaskSwitchContext( void )
  800dcc4:	f85d 7b04 	ldr.w	r7, [sp], #4
  800dcc8:	4770      	bx	lr
  800dcca:	bf00      	nop
- 800dccc:	20005c50 	.word	0x20005c50
- 800dcd0:	20005c3c 	.word	0x20005c3c
- 800dcd4:	20005c30 	.word	0x20005c30
- 800dcd8:	20005758 	.word	0x20005758
- 800dcdc:	20005754 	.word	0x20005754
- 800dce0:	200002a8 	.word	0x200002a8
+ 800dccc:	20005c54 	.word	0x20005c54
+ 800dcd0:	20005c40 	.word	0x20005c40
+ 800dcd4:	20005c34 	.word	0x20005c34
+ 800dcd8:	2000575c 	.word	0x2000575c
+ 800dcdc:	20005758 	.word	0x20005758
+ 800dce0:	200002b0 	.word	0x200002b0
 
 0800dce4 <vTaskPlaceOnEventList>:
 /*-----------------------------------------------------------*/
@@ -35898,7 +35900,7 @@ void vTaskPlaceOnEventList( List_t * const pxEventList, const TickType_t xTicksT
  800dd26:	46bd      	mov	sp, r7
  800dd28:	bd80      	pop	{r7, pc}
  800dd2a:	bf00      	nop
- 800dd2c:	20005754 	.word	0x20005754
+ 800dd2c:	20005758 	.word	0x20005758
 
 0800dd30 <vTaskPlaceOnEventListRestricted>:
 /*-----------------------------------------------------------*/
@@ -35963,7 +35965,7 @@ void vTaskPlaceOnEventList( List_t * const pxEventList, const TickType_t xTicksT
  800dd7e:	3718      	adds	r7, #24
  800dd80:	46bd      	mov	sp, r7
  800dd82:	bd80      	pop	{r7, pc}
- 800dd84:	20005754 	.word	0x20005754
+ 800dd84:	20005758 	.word	0x20005758
 
 0800dd88 <xTaskRemoveFromEventList>:
 
@@ -36093,12 +36095,12 @@ BaseType_t xTaskRemoveFromEventList( const List_t * const pxEventList )
  800de32:	3718      	adds	r7, #24
  800de34:	46bd      	mov	sp, r7
  800de36:	bd80      	pop	{r7, pc}
- 800de38:	20005c50 	.word	0x20005c50
- 800de3c:	20005c30 	.word	0x20005c30
- 800de40:	20005758 	.word	0x20005758
- 800de44:	20005be8 	.word	0x20005be8
- 800de48:	20005754 	.word	0x20005754
- 800de4c:	20005c3c 	.word	0x20005c3c
+ 800de38:	20005c54 	.word	0x20005c54
+ 800de3c:	20005c34 	.word	0x20005c34
+ 800de40:	2000575c 	.word	0x2000575c
+ 800de44:	20005bec 	.word	0x20005bec
+ 800de48:	20005758 	.word	0x20005758
+ 800de4c:	20005c40 	.word	0x20005c40
 
 0800de50 <vTaskSetTimeOutState>:
 	}
@@ -36147,8 +36149,8 @@ void vTaskSetTimeOutState( TimeOut_t * const pxTimeOut )
  800de92:	46bd      	mov	sp, r7
  800de94:	bd80      	pop	{r7, pc}
  800de96:	bf00      	nop
- 800de98:	20005c40 	.word	0x20005c40
- 800de9c:	20005c2c 	.word	0x20005c2c
+ 800de98:	20005c44 	.word	0x20005c44
+ 800de9c:	20005c30 	.word	0x20005c30
 
 0800dea0 <vTaskInternalSetTimeOutState>:
 /*-----------------------------------------------------------*/
@@ -36176,8 +36178,8 @@ void vTaskInternalSetTimeOutState( TimeOut_t * const pxTimeOut )
  800debc:	46bd      	mov	sp, r7
  800debe:	f85d 7b04 	ldr.w	r7, [sp], #4
  800dec2:	4770      	bx	lr
- 800dec4:	20005c40 	.word	0x20005c40
- 800dec8:	20005c2c 	.word	0x20005c2c
+ 800dec4:	20005c44 	.word	0x20005c44
+ 800dec8:	20005c30 	.word	0x20005c30
 
 0800decc <xTaskCheckForTimeOut>:
 /*-----------------------------------------------------------*/
@@ -36322,8 +36324,8 @@ BaseType_t xReturn;
  800df86:	3720      	adds	r7, #32
  800df88:	46bd      	mov	sp, r7
  800df8a:	bd80      	pop	{r7, pc}
- 800df8c:	20005c2c 	.word	0x20005c2c
- 800df90:	20005c40 	.word	0x20005c40
+ 800df8c:	20005c30 	.word	0x20005c30
+ 800df90:	20005c44 	.word	0x20005c44
 
 0800df94 <vTaskMissedYield>:
 /*-----------------------------------------------------------*/
@@ -36341,7 +36343,7 @@ void vTaskMissedYield( void )
  800dfa0:	46bd      	mov	sp, r7
  800dfa2:	f85d 7b04 	ldr.w	r7, [sp], #4
  800dfa6:	4770      	bx	lr
- 800dfa8:	20005c3c 	.word	0x20005c3c
+ 800dfa8:	20005c40 	.word	0x20005c40
 
 0800dfac <prvIdleTask>:
  *
@@ -36381,7 +36383,7 @@ static portTASK_FUNCTION( prvIdleTask, pvParameters )
 		prvCheckTasksWaitingTermination();
  800dfd0:	e7f0      	b.n	800dfb4 <prvIdleTask+0x8>
  800dfd2:	bf00      	nop
- 800dfd4:	20005758 	.word	0x20005758
+ 800dfd4:	2000575c 	.word	0x2000575c
  800dfd8:	e000ed04 	.word	0xe000ed04
 
 0800dfdc <prvInitialiseTaskLists>:
@@ -36462,14 +36464,14 @@ UBaseType_t uxPriority;
  800e036:	46bd      	mov	sp, r7
  800e038:	bd80      	pop	{r7, pc}
  800e03a:	bf00      	nop
- 800e03c:	20005758 	.word	0x20005758
- 800e040:	20005bb8 	.word	0x20005bb8
- 800e044:	20005bcc 	.word	0x20005bcc
- 800e048:	20005be8 	.word	0x20005be8
- 800e04c:	20005bfc 	.word	0x20005bfc
- 800e050:	20005c14 	.word	0x20005c14
- 800e054:	20005be0 	.word	0x20005be0
- 800e058:	20005be4 	.word	0x20005be4
+ 800e03c:	2000575c 	.word	0x2000575c
+ 800e040:	20005bbc 	.word	0x20005bbc
+ 800e044:	20005bd0 	.word	0x20005bd0
+ 800e048:	20005bec 	.word	0x20005bec
+ 800e04c:	20005c00 	.word	0x20005c00
+ 800e050:	20005c18 	.word	0x20005c18
+ 800e054:	20005be4 	.word	0x20005be4
+ 800e058:	20005be8 	.word	0x20005be8
 
 0800e05c <prvCheckTasksWaitingTermination>:
 /*-----------------------------------------------------------*/
@@ -36534,9 +36536,9 @@ static void prvCheckTasksWaitingTermination( void )
  800e0a6:	46bd      	mov	sp, r7
  800e0a8:	bd80      	pop	{r7, pc}
  800e0aa:	bf00      	nop
- 800e0ac:	20005bfc 	.word	0x20005bfc
- 800e0b0:	20005c28 	.word	0x20005c28
- 800e0b4:	20005c10 	.word	0x20005c10
+ 800e0ac:	20005c00 	.word	0x20005c00
+ 800e0b0:	20005c2c 	.word	0x20005c2c
+ 800e0b4:	20005c14 	.word	0x20005c14
 
 0800e0b8 <prvDeleteTCB>:
 /*-----------------------------------------------------------*/
@@ -36670,8 +36672,8 @@ TCB_t *pxTCB;
  800e154:	46bd      	mov	sp, r7
  800e156:	f85d 7b04 	ldr.w	r7, [sp], #4
  800e15a:	4770      	bx	lr
- 800e15c:	20005be0 	.word	0x20005be0
- 800e160:	20005c48 	.word	0x20005c48
+ 800e15c:	20005be4 	.word	0x20005be4
+ 800e160:	20005c4c 	.word	0x20005c4c
 
 0800e164 <xTaskGetSchedulerState>:
 /*-----------------------------------------------------------*/
@@ -36725,8 +36727,8 @@ TCB_t *pxTCB;
  800e190:	46bd      	mov	sp, r7
  800e192:	f85d 7b04 	ldr.w	r7, [sp], #4
  800e196:	4770      	bx	lr
- 800e198:	20005c34 	.word	0x20005c34
- 800e19c:	20005c50 	.word	0x20005c50
+ 800e198:	20005c38 	.word	0x20005c38
+ 800e19c:	20005c54 	.word	0x20005c54
 
 0800e1a0 <xTaskPriorityInherit>:
 /*-----------------------------------------------------------*/
@@ -36892,9 +36894,9 @@ TCB_t *pxTCB;
  800e25e:	3710      	adds	r7, #16
  800e260:	46bd      	mov	sp, r7
  800e262:	bd80      	pop	{r7, pc}
- 800e264:	20005754 	.word	0x20005754
- 800e268:	20005758 	.word	0x20005758
- 800e26c:	20005c30 	.word	0x20005c30
+ 800e264:	20005758 	.word	0x20005758
+ 800e268:	2000575c 	.word	0x2000575c
+ 800e26c:	20005c34 	.word	0x20005c34
 
 0800e270 <xTaskPriorityDisinherit>:
 /*-----------------------------------------------------------*/
@@ -37052,9 +37054,9 @@ TCB_t *pxTCB;
  800e33e:	46bd      	mov	sp, r7
  800e340:	bd80      	pop	{r7, pc}
  800e342:	bf00      	nop
- 800e344:	20005754 	.word	0x20005754
- 800e348:	20005c30 	.word	0x20005c30
- 800e34c:	20005758 	.word	0x20005758
+ 800e344:	20005758 	.word	0x20005758
+ 800e348:	20005c34 	.word	0x20005c34
+ 800e34c:	2000575c 	.word	0x2000575c
 
 0800e350 <vTaskPriorityDisinheritAfterTimeout>:
 /*-----------------------------------------------------------*/
@@ -37251,9 +37253,9 @@ TCB_t *pxTCB;
  800e446:	46bd      	mov	sp, r7
  800e448:	bd80      	pop	{r7, pc}
  800e44a:	bf00      	nop
- 800e44c:	20005754 	.word	0x20005754
- 800e450:	20005758 	.word	0x20005758
- 800e454:	20005c30 	.word	0x20005c30
+ 800e44c:	20005758 	.word	0x20005758
+ 800e450:	2000575c 	.word	0x2000575c
+ 800e454:	20005c34 	.word	0x20005c34
 
 0800e458 <pvTaskIncrementMutexHeldCount>:
 /*-----------------------------------------------------------*/
@@ -37288,7 +37290,7 @@ TCB_t *pxTCB;
  800e474:	46bd      	mov	sp, r7
  800e476:	f85d 7b04 	ldr.w	r7, [sp], #4
  800e47a:	4770      	bx	lr
- 800e47c:	20005754 	.word	0x20005754
+ 800e47c:	20005758 	.word	0x20005758
 
 0800e480 <prvAddCurrentTaskToDelayedList>:
 
@@ -37398,12 +37400,12 @@ const TickType_t xConstTickCount = xTickCount;
  800e50a:	3710      	adds	r7, #16
  800e50c:	46bd      	mov	sp, r7
  800e50e:	bd80      	pop	{r7, pc}
- 800e510:	20005c2c 	.word	0x20005c2c
- 800e514:	20005754 	.word	0x20005754
- 800e518:	20005c14 	.word	0x20005c14
- 800e51c:	20005be4 	.word	0x20005be4
- 800e520:	20005be0 	.word	0x20005be0
- 800e524:	20005c48 	.word	0x20005c48
+ 800e510:	20005c30 	.word	0x20005c30
+ 800e514:	20005758 	.word	0x20005758
+ 800e518:	20005c18 	.word	0x20005c18
+ 800e51c:	20005be8 	.word	0x20005be8
+ 800e520:	20005be4 	.word	0x20005be4
+ 800e524:	20005c4c 	.word	0x20005c4c
 
 0800e528 <xTimerCreateTimerTask>:
 									TimerCallbackFunction_t pxCallbackFunction,
@@ -37505,10 +37507,10 @@ BaseType_t xReturn = pdFAIL;
  800e5a6:	46bd      	mov	sp, r7
  800e5a8:	bd80      	pop	{r7, pc}
  800e5aa:	bf00      	nop
- 800e5ac:	20005c84 	.word	0x20005c84
+ 800e5ac:	20005c88 	.word	0x20005c88
  800e5b0:	0801fe8c 	.word	0x0801fe8c
  800e5b4:	0800e6f5 	.word	0x0800e6f5
- 800e5b8:	20005c88 	.word	0x20005c88
+ 800e5b8:	20005c8c 	.word	0x20005c8c
 
 0800e5bc <xTimerGenericCommand>:
 	}
@@ -37619,7 +37621,7 @@ DaemonTaskMessage_t xMessage;
  800e64e:	3728      	adds	r7, #40	@ 0x28
  800e650:	46bd      	mov	sp, r7
  800e652:	bd80      	pop	{r7, pc}
- 800e654:	20005c84 	.word	0x20005c84
+ 800e654:	20005c88 	.word	0x20005c88
 
 0800e658 <prvProcessExpiredTimer>:
 	return pxTimer->pcTimerName;
@@ -37727,7 +37729,7 @@ Timer_t * const pxTimer = ( Timer_t * ) listGET_OWNER_OF_HEAD_ENTRY( pxCurrentTi
  800e6ea:	46bd      	mov	sp, r7
  800e6ec:	bd80      	pop	{r7, pc}
  800e6ee:	bf00      	nop
- 800e6f0:	20005c7c 	.word	0x20005c7c
+ 800e6f0:	20005c80 	.word	0x20005c80
 
 0800e6f4 <prvTimerTask>:
 /*-----------------------------------------------------------*/
@@ -37864,8 +37866,8 @@ BaseType_t xTimerListsWereSwitched;
  800e7a6:	46bd      	mov	sp, r7
  800e7a8:	bd80      	pop	{r7, pc}
  800e7aa:	bf00      	nop
- 800e7ac:	20005c80 	.word	0x20005c80
- 800e7b0:	20005c84 	.word	0x20005c84
+ 800e7ac:	20005c84 	.word	0x20005c84
+ 800e7b0:	20005c88 	.word	0x20005c88
  800e7b4:	e000ed04 	.word	0xe000ed04
 
 0800e7b8 <prvGetNextExpireTime>:
@@ -37924,7 +37926,7 @@ static TickType_t prvGetNextExpireTime( BaseType_t * const pxListWasEmpty )
  800e7f4:	f85d 7b04 	ldr.w	r7, [sp], #4
  800e7f8:	4770      	bx	lr
  800e7fa:	bf00      	nop
- 800e7fc:	20005c7c 	.word	0x20005c7c
+ 800e7fc:	20005c80 	.word	0x20005c80
 
 0800e800 <prvSampleTimeNow>:
 /*-----------------------------------------------------------*/
@@ -37978,7 +37980,7 @@ PRIVILEGED_DATA static TickType_t xLastTime = ( TickType_t ) 0U; /*lint !e956 Va
  800e836:	46bd      	mov	sp, r7
  800e838:	bd80      	pop	{r7, pc}
  800e83a:	bf00      	nop
- 800e83c:	20005c8c 	.word	0x20005c8c
+ 800e83c:	20005c90 	.word	0x20005c90
 
 0800e840 <prvInsertTimerInActiveList>:
 /*-----------------------------------------------------------*/
@@ -38082,8 +38084,8 @@ BaseType_t xProcessTimerNow = pdFALSE;
  800e8b6:	3718      	adds	r7, #24
  800e8b8:	46bd      	mov	sp, r7
  800e8ba:	bd80      	pop	{r7, pc}
- 800e8bc:	20005c80 	.word	0x20005c80
- 800e8c0:	20005c7c 	.word	0x20005c7c
+ 800e8bc:	20005c84 	.word	0x20005c84
+ 800e8c0:	20005c80 	.word	0x20005c80
 
 0800e8c4 <prvProcessReceivedCommands>:
 /*-----------------------------------------------------------*/
@@ -38382,7 +38384,7 @@ TickType_t xTimeNow;
  800ea86:	46bd      	mov	sp, r7
  800ea88:	bd80      	pop	{r7, pc}
  800ea8a:	bf00      	nop
- 800ea8c:	20005c84 	.word	0x20005c84
+ 800ea8c:	20005c88 	.word	0x20005c88
 
 0800ea90 <prvSwitchTimerLists>:
 /*-----------------------------------------------------------*/
@@ -38526,8 +38528,8 @@ static void prvSwitchTimerLists( void )
  800eb4e:	46bd      	mov	sp, r7
  800eb50:	bd80      	pop	{r7, pc}
  800eb52:	bf00      	nop
- 800eb54:	20005c7c 	.word	0x20005c7c
- 800eb58:	20005c80 	.word	0x20005c80
+ 800eb54:	20005c80 	.word	0x20005c80
+ 800eb58:	20005c84 	.word	0x20005c84
 
 0800eb5c <prvCheckForValidListAndQueue>:
 /*-----------------------------------------------------------*/
@@ -38608,13 +38610,13 @@ static void prvCheckForValidListAndQueue( void )
  800ebb6:	46bd      	mov	sp, r7
  800ebb8:	bd80      	pop	{r7, pc}
  800ebba:	bf00      	nop
- 800ebbc:	20005c84 	.word	0x20005c84
- 800ebc0:	20005c54 	.word	0x20005c54
- 800ebc4:	20005c68 	.word	0x20005c68
- 800ebc8:	20005c7c 	.word	0x20005c7c
- 800ebcc:	20005c80 	.word	0x20005c80
- 800ebd0:	20005d30 	.word	0x20005d30
- 800ebd4:	20005c90 	.word	0x20005c90
+ 800ebbc:	20005c88 	.word	0x20005c88
+ 800ebc0:	20005c58 	.word	0x20005c58
+ 800ebc4:	20005c6c 	.word	0x20005c6c
+ 800ebc8:	20005c80 	.word	0x20005c80
+ 800ebcc:	20005c84 	.word	0x20005c84
+ 800ebd0:	20005d34 	.word	0x20005d34
+ 800ebd4:	20005c94 	.word	0x20005c94
  800ebd8:	0801fe94 	.word	0x0801fe94
 
 0800ebdc <pxPortInitialiseStack>:
@@ -38756,7 +38758,7 @@ volatile uint32_t ulDummy = 0;
  800ec94:	f85d 7b04 	ldr.w	r7, [sp], #4
  800ec98:	4770      	bx	lr
  800ec9a:	bf00      	nop
- 800ec9c:	20000034 	.word	0x20000034
+ 800ec9c:	2000003c 	.word	0x2000003c
 
 0800eca0 <SVC_Handler>:
 /*-----------------------------------------------------------*/
@@ -38776,7 +38778,7 @@ void vPortSVCHandler( void )
  800ecbc:	f3af 8000 	nop.w
 
 0800ecc0 <pxCurrentTCBConst2>:
- 800ecc0:	20005754 	.word	0x20005754
+ 800ecc0:	20005758 	.word	0x20005758
 					"	bx r14							\n"
 					"									\n"
 					"	.align 4						\n"
@@ -39040,10 +39042,10 @@ BaseType_t xPortStartScheduler( void )
  800ee18:	410fc271 	.word	0x410fc271
  800ee1c:	410fc270 	.word	0x410fc270
  800ee20:	e000e400 	.word	0xe000e400
- 800ee24:	20005d80 	.word	0x20005d80
- 800ee28:	20005d84 	.word	0x20005d84
+ 800ee24:	20005d84 	.word	0x20005d84
+ 800ee28:	20005d88 	.word	0x20005d88
  800ee2c:	e000ed20 	.word	0xe000ed20
- 800ee30:	20000034 	.word	0x20000034
+ 800ee30:	2000003c 	.word	0x2000003c
  800ee34:	e000ef34 	.word	0xe000ef34
 
 0800ee38 <vPortEnterCritical>:
@@ -39106,7 +39108,7 @@ void vPortEnterCritical( void )
  800ee8c:	f85d 7b04 	ldr.w	r7, [sp], #4
  800ee90:	4770      	bx	lr
  800ee92:	bf00      	nop
- 800ee94:	20000034 	.word	0x20000034
+ 800ee94:	2000003c 	.word	0x2000003c
  800ee98:	e000ed04 	.word	0xe000ed04
 
 0800ee9c <vPortExitCritical>:
@@ -39159,7 +39161,7 @@ void vPortExitCritical( void )
  800eee4:	46bd      	mov	sp, r7
  800eee6:	f85d 7b04 	ldr.w	r7, [sp], #4
  800eeea:	4770      	bx	lr
- 800eeec:	20000034 	.word	0x20000034
+ 800eeec:	2000003c 	.word	0x2000003c
 
 0800eef0 <PendSV_Handler>:
 
@@ -39199,7 +39201,7 @@ void xPortPendSVHandler( void )
  800ef4c:	f3af 8000 	nop.w
 
 0800ef50 <pxCurrentTCBConst>:
- 800ef50:	20005754 	.word	0x20005754
+ 800ef50:	20005758 	.word	0x20005758
 	"										\n"
 	"	.align 4							\n"
 	"pxCurrentTCBConst: .word pxCurrentTCB	\n"
@@ -39304,7 +39306,7 @@ __attribute__(( weak )) void vPortSetupTimerInterrupt( void )
  800efce:	bf00      	nop
  800efd0:	e000e010 	.word	0xe000e010
  800efd4:	e000e018 	.word	0xe000e018
- 800efd8:	20000014 	.word	0x20000014
+ 800efd8:	2000001c 	.word	0x2000001c
  800efdc:	10624dd3 	.word	0x10624dd3
  800efe0:	e000e014 	.word	0xe000e014
 
@@ -39412,9 +39414,9 @@ static void vPortEnableVFP( void )
  800f068:	4770      	bx	lr
  800f06a:	bf00      	nop
  800f06c:	e000e3f0 	.word	0xe000e3f0
- 800f070:	20005d80 	.word	0x20005d80
+ 800f070:	20005d84 	.word	0x20005d84
  800f074:	e000ed0c 	.word	0xe000ed0c
- 800f078:	20005d84 	.word	0x20005d84
+ 800f078:	20005d88 	.word	0x20005d88
 
 0800f07c <pvPortMalloc>:
 static size_t xBlockAllocatedBit = 0;
@@ -39711,12 +39713,12 @@ void *pvReturn = NULL;
  800f1fa:	3728      	adds	r7, #40	@ 0x28
  800f1fc:	46bd      	mov	sp, r7
  800f1fe:	bd80      	pop	{r7, pc}
- 800f200:	20009d90 	.word	0x20009d90
- 800f204:	20009da4 	.word	0x20009da4
- 800f208:	20009d94 	.word	0x20009d94
- 800f20c:	20009d88 	.word	0x20009d88
- 800f210:	20009d98 	.word	0x20009d98
- 800f214:	20009d9c 	.word	0x20009d9c
+ 800f200:	20009d94 	.word	0x20009d94
+ 800f204:	20009da8 	.word	0x20009da8
+ 800f208:	20009d98 	.word	0x20009d98
+ 800f20c:	20009d8c 	.word	0x20009d8c
+ 800f210:	20009d9c 	.word	0x20009d9c
+ 800f214:	20009da0 	.word	0x20009da0
 
 0800f218 <vPortFree>:
 /*-----------------------------------------------------------*/
@@ -39849,9 +39851,9 @@ BlockLink_t *pxLink;
  800f2ce:	46bd      	mov	sp, r7
  800f2d0:	bd80      	pop	{r7, pc}
  800f2d2:	bf00      	nop
- 800f2d4:	20009da4 	.word	0x20009da4
- 800f2d8:	20009d94 	.word	0x20009d94
- 800f2dc:	20009da0 	.word	0x20009da0
+ 800f2d4:	20009da8 	.word	0x20009da8
+ 800f2d8:	20009d98 	.word	0x20009d98
+ 800f2dc:	20009da4 	.word	0x20009da4
 
 0800f2e0 <prvHeapInit>:
 	/* This just exists to keep the linker quiet. */
@@ -39984,12 +39986,12 @@ size_t xTotalHeapSize = configTOTAL_HEAP_SIZE;
  800f384:	46bd      	mov	sp, r7
  800f386:	f85d 7b04 	ldr.w	r7, [sp], #4
  800f38a:	4770      	bx	lr
- 800f38c:	20005d88 	.word	0x20005d88
- 800f390:	20009d88 	.word	0x20009d88
- 800f394:	20009d90 	.word	0x20009d90
- 800f398:	20009d98 	.word	0x20009d98
- 800f39c:	20009d94 	.word	0x20009d94
- 800f3a0:	20009da4 	.word	0x20009da4
+ 800f38c:	20005d8c 	.word	0x20005d8c
+ 800f390:	20009d8c 	.word	0x20009d8c
+ 800f394:	20009d94 	.word	0x20009d94
+ 800f398:	20009d9c 	.word	0x20009d9c
+ 800f39c:	20009d98 	.word	0x20009d98
+ 800f3a0:	20009da8 	.word	0x20009da8
 
 0800f3a4 <prvInsertBlockIntoFreeList>:
 /*-----------------------------------------------------------*/
@@ -40133,8 +40135,8 @@ uint8_t *puc;
  800f448:	f85d 7b04 	ldr.w	r7, [sp], #4
  800f44c:	4770      	bx	lr
  800f44e:	bf00      	nop
- 800f450:	20009d88 	.word	0x20009d88
- 800f454:	20009d90 	.word	0x20009d90
+ 800f450:	20009d8c 	.word	0x20009d8c
+ 800f454:	20009d94 	.word	0x20009d94
 
 0800f458 <rcl_get_zero_initialized_init_options>:
  800f458:	2000      	movs	r0, #0
@@ -40411,7 +40413,7 @@ uint8_t *puc;
  800f6d2:	b007      	add	sp, #28
  800f6d4:	bdf0      	pop	{r4, r5, r6, r7, pc}
  800f6d6:	bf00      	nop
- 800f6d8:	20000038 	.word	0x20000038
+ 800f6d8:	20000040 	.word	0x20000040
 
 0800f6dc <rcl_node_options_copy>:
  800f6dc:	b1c8      	cbz	r0, 800f712 <rcl_node_options_copy+0x36>
@@ -40671,7 +40673,7 @@ uint8_t *puc;
  800f946:	4630      	mov	r0, r6
  800f948:	b007      	add	sp, #28
  800f94a:	bdf0      	pop	{r4, r5, r6, r7, pc}
- 800f94c:	20009da8 	.word	0x20009da8
+ 800f94c:	20009db0 	.word	0x20009db0
  800f950:	0801ff10 	.word	0x0801ff10
 
 0800f954 <rcl_publish>:
@@ -40939,7 +40941,7 @@ uint8_t *puc;
  800fbdc:	b008      	add	sp, #32
  800fbde:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
  800fbe2:	bf00      	nop
- 800fbe4:	20009e10 	.word	0x20009e10
+ 800fbe4:	20009e18 	.word	0x20009e18
  800fbe8:	0801ff68 	.word	0x0801ff68
 
 0800fbec <rcl_take>:
@@ -41945,7 +41947,7 @@ uint8_t *puc;
  8010556:	4770      	bx	lr
  8010558:	4618      	mov	r0, r3
  801055a:	e7f3      	b.n	8010544 <rcutils_set_default_allocator+0x24>
- 801055c:	20000054 	.word	0x20000054
+ 801055c:	2000005c 	.word	0x2000005c
 
 08010560 <rcutils_get_default_allocator>:
  8010560:	b470      	push	{r4, r5, r6}
@@ -41960,7 +41962,7 @@ uint8_t *puc;
  8010572:	bc70      	pop	{r4, r5, r6}
  8010574:	4770      	bx	lr
  8010576:	bf00      	nop
- 8010578:	20000054 	.word	0x20000054
+ 8010578:	2000005c 	.word	0x2000005c
 
 0801057c <rcutils_allocator_is_valid>:
  801057c:	b158      	cbz	r0, 8010596 <rcutils_allocator_is_valid+0x1a>
@@ -41993,9 +41995,9 @@ uint8_t *puc;
  80105ae:	4b04      	ldr	r3, [pc, #16]	@ (80105c0 <rcutils_get_error_string+0x28>)
  80105b0:	7818      	ldrb	r0, [r3, #0]
  80105b2:	4770      	bx	lr
- 80105b4:	20009e80 	.word	0x20009e80
- 80105b8:	20009e81 	.word	0x20009e81
- 80105bc:	2000a0e8 	.word	0x2000a0e8
+ 80105b4:	20009e88 	.word	0x20009e88
+ 80105b8:	20009e89 	.word	0x20009e89
+ 80105bc:	2000a0f0 	.word	0x2000a0f0
  80105c0:	080200ec 	.word	0x080200ec
 
 080105c4 <rcutils_reset_error>:
@@ -42014,17 +42016,17 @@ uint8_t *puc;
  80105de:	700b      	strb	r3, [r1, #0]
  80105e0:	bcd0      	pop	{r4, r6, r7}
  80105e2:	4770      	bx	lr
- 80105e4:	2000a0f0 	.word	0x2000a0f0
- 80105e8:	2000a0e8 	.word	0x2000a0e8
- 80105ec:	20009e81 	.word	0x20009e81
- 80105f0:	20009e80 	.word	0x20009e80
+ 80105e4:	2000a0f8 	.word	0x2000a0f8
+ 80105e8:	2000a0f0 	.word	0x2000a0f0
+ 80105ec:	20009e89 	.word	0x20009e89
+ 80105f0:	20009e88 	.word	0x20009e88
 
 080105f4 <rcutils_get_zero_initialized_string_map>:
  80105f4:	4b01      	ldr	r3, [pc, #4]	@ (80105fc <rcutils_get_zero_initialized_string_map+0x8>)
  80105f6:	2000      	movs	r0, #0
  80105f8:	6018      	str	r0, [r3, #0]
  80105fa:	4770      	bx	lr
- 80105fc:	20009e84 	.word	0x20009e84
+ 80105fc:	20009e8c 	.word	0x20009e8c
 
 08010600 <rcutils_string_map_reserve>:
  8010600:	2800      	cmp	r0, #0
@@ -42529,7 +42531,7 @@ uint8_t *puc;
  8010a7a:	200b      	movs	r0, #11
  8010a7c:	bc70      	pop	{r4, r5, r6}
  8010a7e:	4770      	bx	lr
- 8010a80:	2000a100 	.word	0x2000a100
+ 8010a80:	2000a108 	.word	0x2000a108
 
 08010a84 <rmw_init_options_init>:
  8010a84:	b084      	sub	sp, #16
@@ -42594,9 +42596,9 @@ uint8_t *puc;
  8010b1e:	bf00      	nop
  8010b20:	0802087c 	.word	0x0802087c
  8010b24:	080200f0 	.word	0x080200f0
- 8010b28:	2000d41c 	.word	0x2000d41c
- 8010b2c:	2000d070 	.word	0x2000d070
- 8010b30:	2000a100 	.word	0x2000a100
+ 8010b28:	2000d424 	.word	0x2000d424
+ 8010b2c:	2000d078 	.word	0x2000d078
+ 8010b30:	2000a108 	.word	0x2000a108
 
 08010b34 <rmw_init_options_copy>:
  8010b34:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
@@ -42655,7 +42657,7 @@ uint8_t *puc;
  8010bac:	2301      	movs	r3, #1
  8010bae:	e7d0      	b.n	8010b52 <rmw_init_options_copy+0x1e>
  8010bb0:	0802087c 	.word	0x0802087c
- 8010bb4:	2000d41c 	.word	0x2000d41c
+ 8010bb4:	2000d424 	.word	0x2000d424
 
 08010bb8 <rmw_init_options_fini>:
  8010bb8:	2800      	cmp	r0, #0
@@ -42713,7 +42715,7 @@ uint8_t *puc;
  8010c2c:	4618      	mov	r0, r3
  8010c2e:	4770      	bx	lr
  8010c30:	0802087c 	.word	0x0802087c
- 8010c34:	2000d41c 	.word	0x2000d41c
+ 8010c34:	2000d424 	.word	0x2000d424
 
 08010c38 <rmw_init>:
  8010c38:	e92d 47f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, sl, lr}
@@ -42902,28 +42904,28 @@ uint8_t *puc;
  8010e38:	2701      	movs	r7, #1
  8010e3a:	e7d5      	b.n	8010de8 <rmw_init+0x1b0>
  8010e3c:	0802087c 	.word	0x0802087c
- 8010e40:	2000d4f8 	.word	0x2000d4f8
- 8010e44:	2000d2c8 	.word	0x2000d2c8
- 8010e48:	2000a120 	.word	0x2000a120
- 8010e4c:	2000af00 	.word	0x2000af00
- 8010e50:	2000d0f4 	.word	0x2000d0f4
- 8010e54:	2000d2d8 	.word	0x2000d2d8
- 8010e58:	2000aa28 	.word	0x2000aa28
- 8010e5c:	2000d38c 	.word	0x2000d38c
- 8010e60:	2000a140 	.word	0x2000a140
- 8010e64:	2000a130 	.word	0x2000a130
- 8010e68:	2000d430 	.word	0x2000d430
- 8010e6c:	2000d37c 	.word	0x2000d37c
- 8010e70:	2000ae38 	.word	0x2000ae38
- 8010e74:	2000a9b0 	.word	0x2000a9b0
- 8010e78:	2000d104 	.word	0x2000d104
- 8010e7c:	2000d2b8 	.word	0x2000d2b8
- 8010e80:	2000d070 	.word	0x2000d070
- 8010e84:	2000d41c 	.word	0x2000d41c
- 8010e88:	2000d000 	.word	0x2000d000
- 8010e8c:	2000eaa0 	.word	0x2000eaa0
- 8010e90:	2000d39c 	.word	0x2000d39c
- 8010e94:	2000d2a8 	.word	0x2000d2a8
+ 8010e40:	2000d500 	.word	0x2000d500
+ 8010e44:	2000d2d0 	.word	0x2000d2d0
+ 8010e48:	2000a128 	.word	0x2000a128
+ 8010e4c:	2000af08 	.word	0x2000af08
+ 8010e50:	2000d0fc 	.word	0x2000d0fc
+ 8010e54:	2000d2e0 	.word	0x2000d2e0
+ 8010e58:	2000aa30 	.word	0x2000aa30
+ 8010e5c:	2000d394 	.word	0x2000d394
+ 8010e60:	2000a148 	.word	0x2000a148
+ 8010e64:	2000a138 	.word	0x2000a138
+ 8010e68:	2000d438 	.word	0x2000d438
+ 8010e6c:	2000d384 	.word	0x2000d384
+ 8010e70:	2000ae40 	.word	0x2000ae40
+ 8010e74:	2000a9b8 	.word	0x2000a9b8
+ 8010e78:	2000d10c 	.word	0x2000d10c
+ 8010e7c:	2000d2c0 	.word	0x2000d2c0
+ 8010e80:	2000d078 	.word	0x2000d078
+ 8010e84:	2000d424 	.word	0x2000d424
+ 8010e88:	2000d008 	.word	0x2000d008
+ 8010e8c:	2000eaa8 	.word	0x2000eaa8
+ 8010e90:	2000d3a4 	.word	0x2000d3a4
+ 8010e94:	2000d2b0 	.word	0x2000d2b0
  8010e98:	08019459 	.word	0x08019459
  8010e9c:	08019451 	.word	0x08019451
  8010ea0:	080194ed 	.word	0x080194ed
@@ -42970,7 +42972,7 @@ uint8_t *puc;
  8010f02:	e7df      	b.n	8010ec4 <rmw_context_fini+0x1c>
  8010f04:	4626      	mov	r6, r4
  8010f06:	e7dd      	b.n	8010ec4 <rmw_context_fini+0x1c>
- 8010f08:	2000d0f4 	.word	0x2000d0f4
+ 8010f08:	2000d0fc 	.word	0x2000d0fc
 
 08010f0c <create_node>:
  8010f0c:	e92d 43f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, lr}
@@ -43059,9 +43061,9 @@ uint8_t *puc;
  8010fe8:	4803      	ldr	r0, [pc, #12]	@ (8010ff8 <create_node+0xec>)
  8010fea:	f00b ffc3 	bl	801cf74 <sniprintf>
  8010fee:	e7d7      	b.n	8010fa0 <create_node+0x94>
- 8010ff0:	2000d0f4 	.word	0x2000d0f4
+ 8010ff0:	2000d0fc 	.word	0x2000d0fc
  8010ff4:	08020130 	.word	0x08020130
- 8010ff8:	20009e88 	.word	0x20009e88
+ 8010ff8:	20009e90 	.word	0x20009e90
  8010ffc:	080200f4 	.word	0x080200f4
 
 08011000 <rmw_create_node>:
@@ -43185,10 +43187,10 @@ uint8_t *puc;
  801110c:	e7ac      	b.n	8011068 <rmw_destroy_node+0x38>
  801110e:	bf00      	nop
  8011110:	0802087c 	.word	0x0802087c
- 8011114:	2000a130 	.word	0x2000a130
- 8011118:	2000d38c 	.word	0x2000d38c
- 801111c:	2000d37c 	.word	0x2000d37c
- 8011120:	2000a9b0 	.word	0x2000a9b0
+ 8011114:	2000a138 	.word	0x2000a138
+ 8011118:	2000d394 	.word	0x2000d394
+ 801111c:	2000d384 	.word	0x2000d384
+ 8011120:	2000a9b8 	.word	0x2000a9b8
 
 08011124 <rmw_node_get_graph_guard_condition>:
  8011124:	6843      	ldr	r3, [r0, #4]
@@ -43430,7 +43432,7 @@ uint8_t *puc;
  80113a0:	b007      	add	sp, #28
  80113a2:	e8bd 8ff0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, pc}
  80113a6:	bf00      	nop
- 80113a8:	2000a130 	.word	0x2000a130
+ 80113a8:	2000a138 	.word	0x2000a138
  80113ac:	08020130 	.word	0x08020130
  80113b0:	080200fc 	.word	0x080200fc
 
@@ -43708,7 +43710,7 @@ uint8_t *puc;
  801168c:	4620      	mov	r0, r4
  801168e:	b00d      	add	sp, #52	@ 0x34
  8011690:	e8bd 8ff0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, pc}
- 8011694:	2000d38c 	.word	0x2000d38c
+ 8011694:	2000d394 	.word	0x2000d394
  8011698:	08020130 	.word	0x08020130
  801169c:	080200fc 	.word	0x080200fc
 
@@ -43860,7 +43862,7 @@ uint8_t *puc;
  80117fc:	bdf0      	pop	{r4, r5, r6, r7, pc}
  80117fe:	bf00      	nop
  8011800:	0802087c 	.word	0x0802087c
- 8011804:	2000a120 	.word	0x2000a120
+ 8011804:	2000a128 	.word	0x2000a128
 
 08011808 <rmw_uxrce_transport_init>:
  8011808:	b508      	push	{r3, lr}
@@ -43880,7 +43882,7 @@ uint8_t *puc;
  801182c:	f080 0001 	eor.w	r0, r0, #1
  8011830:	b2c0      	uxtb	r0, r0
  8011832:	bd08      	pop	{r3, pc}
- 8011834:	2000a100 	.word	0x2000a100
+ 8011834:	2000a108 	.word	0x2000a108
 
 08011838 <rmw_uxrce_init_service_memory>:
  8011838:	b1b2      	cbz	r2, 8011868 <rmw_uxrce_init_service_memory+0x30>
@@ -44156,7 +44158,7 @@ uint8_t *puc;
  8011a8c:	4601      	mov	r1, r0
  8011a8e:	4801      	ldr	r0, [pc, #4]	@ (8011a94 <rmw_uxrce_fini_session_memory+0x8>)
  8011a90:	f007 bdd2 	b.w	8019638 <put_memory>
- 8011a94:	2000d2c8 	.word	0x2000d2c8
+ 8011a94:	2000d2d0 	.word	0x2000d2d0
 
 08011a98 <rmw_uxrce_fini_node_memory>:
  8011a98:	b538      	push	{r3, r4, r5, lr}
@@ -44178,7 +44180,7 @@ uint8_t *puc;
  8011abc:	bd38      	pop	{r3, r4, r5, pc}
  8011abe:	bf00      	nop
  8011ac0:	0802087c 	.word	0x0802087c
- 8011ac4:	2000d0f4 	.word	0x2000d0f4
+ 8011ac4:	2000d0fc 	.word	0x2000d0fc
 
 08011ac8 <rmw_uxrce_fini_publisher_memory>:
  8011ac8:	b510      	push	{r4, lr}
@@ -44198,7 +44200,7 @@ uint8_t *puc;
  8011ae8:	6063      	str	r3, [r4, #4]
  8011aea:	bd10      	pop	{r4, pc}
  8011aec:	0802087c 	.word	0x0802087c
- 8011af0:	2000a130 	.word	0x2000a130
+ 8011af0:	2000a138 	.word	0x2000a138
 
 08011af4 <rmw_uxrce_fini_subscription_memory>:
  8011af4:	b510      	push	{r4, lr}
@@ -44218,7 +44220,7 @@ uint8_t *puc;
  8011b14:	6063      	str	r3, [r4, #4]
  8011b16:	bd10      	pop	{r4, pc}
  8011b18:	0802087c 	.word	0x0802087c
- 8011b1c:	2000d38c 	.word	0x2000d38c
+ 8011b1c:	2000d394 	.word	0x2000d394
 
 08011b20 <rmw_uxrce_fini_service_memory>:
  8011b20:	b510      	push	{r4, lr}
@@ -44238,7 +44240,7 @@ uint8_t *puc;
  8011b40:	6063      	str	r3, [r4, #4]
  8011b42:	bd10      	pop	{r4, pc}
  8011b44:	0802087c 	.word	0x0802087c
- 8011b48:	2000d37c 	.word	0x2000d37c
+ 8011b48:	2000d384 	.word	0x2000d384
 
 08011b4c <rmw_uxrce_fini_client_memory>:
  8011b4c:	b510      	push	{r4, lr}
@@ -44258,7 +44260,7 @@ uint8_t *puc;
  8011b6c:	6063      	str	r3, [r4, #4]
  8011b6e:	bd10      	pop	{r4, pc}
  8011b70:	0802087c 	.word	0x0802087c
- 8011b74:	2000a9b0 	.word	0x2000a9b0
+ 8011b74:	2000a9b8 	.word	0x2000a9b8
 
 08011b78 <rmw_uxrce_fini_topic_memory>:
  8011b78:	b510      	push	{r4, lr}
@@ -44270,7 +44272,7 @@ uint8_t *puc;
  8011b86:	61a3      	str	r3, [r4, #24]
  8011b88:	bd10      	pop	{r4, pc}
  8011b8a:	bf00      	nop
- 8011b8c:	2000d2b8 	.word	0x2000d2b8
+ 8011b8c:	2000d2c0 	.word	0x2000d2c0
 
 08011b90 <rmw_uxrce_get_static_input_buffer_for_entity>:
  8011b90:	b082      	sub	sp, #8
@@ -44337,7 +44339,7 @@ uint8_t *puc;
  8011c1c:	f007 bcfc 	b.w	8019618 <get_memory>
  8011c20:	4629      	mov	r1, r5
  8011c22:	e7ca      	b.n	8011bba <rmw_uxrce_get_static_input_buffer_for_entity+0x2a>
- 8011c24:	2000a120 	.word	0x2000a120
+ 8011c24:	2000a128 	.word	0x2000a128
 
 08011c28 <rmw_uxrce_find_static_input_buffer_by_owner>:
  8011c28:	4b12      	ldr	r3, [pc, #72]	@ (8011c74 <rmw_uxrce_find_static_input_buffer_by_owner+0x4c>)
@@ -44371,7 +44373,7 @@ uint8_t *puc;
  8011c6e:	4618      	mov	r0, r3
  8011c70:	4770      	bx	lr
  8011c72:	bf00      	nop
- 8011c74:	2000a120 	.word	0x2000a120
+ 8011c74:	2000a128 	.word	0x2000a128
 
 08011c78 <rmw_uxrce_clean_expired_static_input_buffer>:
  8011c78:	e92d 4ff0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, lr}
@@ -44455,7 +44457,7 @@ uint8_t *puc;
  8011d54:	f3af 8000 	nop.w
  8011d58:	fc23ac00 	.word	0xfc23ac00
  8011d5c:	00000006 	.word	0x00000006
- 8011d60:	2000a120 	.word	0x2000a120
+ 8011d60:	2000a128 	.word	0x2000a128
  8011d64:	3b9aca00 	.word	0x3b9aca00
 
 08011d68 <run_xrce_session>:
@@ -44658,7 +44660,7 @@ uint8_t *puc;
 08011efc <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__Int32>:
  8011efc:	4800      	ldr	r0, [pc, #0]	@ (8011f00 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__Int32+0x4>)
  8011efe:	4770      	bx	lr
- 8011f00:	20000068 	.word	0x20000068
+ 8011f00:	20000070 	.word	0x20000070
 
 08011f04 <_Int32MultiArray__max_serialized_size>:
  8011f04:	b500      	push	{lr}
@@ -44791,7 +44793,7 @@ uint8_t *puc;
 08012018 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__Int32MultiArray>:
  8012018:	4800      	ldr	r0, [pc, #0]	@ (801201c <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__Int32MultiArray+0x4>)
  801201a:	4770      	bx	lr
- 801201c:	20000090 	.word	0x20000090
+ 801201c:	20000098 	.word	0x20000098
 
 08012020 <_MultiArrayLayout__max_serialized_size>:
  8012020:	b508      	push	{r3, lr}
@@ -44946,7 +44948,7 @@ uint8_t *puc;
 08012164 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__MultiArrayLayout>:
  8012164:	4800      	ldr	r0, [pc, #0]	@ (8012168 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__MultiArrayLayout+0x4>)
  8012166:	4770      	bx	lr
- 8012168:	200000b8 	.word	0x200000b8
+ 8012168:	200000c0 	.word	0x200000c0
 
 0801216c <_String__max_serialized_size>:
  801216c:	2000      	movs	r0, #0
@@ -45049,7 +45051,7 @@ uint8_t *puc;
 08012230 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__String>:
  8012230:	4800      	ldr	r0, [pc, #0]	@ (8012234 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__String+0x4>)
  8012232:	4770      	bx	lr
- 8012234:	200000e0 	.word	0x200000e0
+ 8012234:	200000e8 	.word	0x200000e8
 
 08012238 <ucdr_serialize_bool>:
  8012238:	b538      	push	{r3, r4, r5, lr}
@@ -47647,7 +47649,7 @@ uint8_t *puc;
  8013a36:	7818      	ldrb	r0, [r3, #0]
  8013a38:	4770      	bx	lr
  8013a3a:	bf00      	nop
- 8013a3c:	20009ec4 	.word	0x20009ec4
+ 8013a3c:	20009ecc 	.word	0x20009ecc
 
 08013a40 <recv_custom_msg>:
  8013a40:	e92d 4ff0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, lr}
@@ -47703,7 +47705,7 @@ uint8_t *puc;
  8013acc:	b009      	add	sp, #36	@ 0x24
  8013ace:	e8bd 8ff0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, sl, fp, pc}
  8013ad2:	bf00      	nop
- 8013ad4:	20009ec4 	.word	0x20009ec4
+ 8013ad4:	20009ecc 	.word	0x20009ecc
 
 08013ad8 <send_custom_msg>:
  8013ad8:	b570      	push	{r4, r5, r6, lr}
@@ -47737,7 +47739,7 @@ uint8_t *puc;
  8013b22:	b006      	add	sp, #24
  8013b24:	bd70      	pop	{r4, r5, r6, pc}
  8013b26:	bf00      	nop
- 8013b28:	20009ec4 	.word	0x20009ec4
+ 8013b28:	20009ecc 	.word	0x20009ecc
 
 08013b2c <uxr_set_custom_transport_callbacks>:
  8013b2c:	b430      	push	{r4, r5}
@@ -53746,7 +53748,7 @@ uint8_t *puc;
  801766e:	6260      	streq	r0, [r4, #36]	@ 0x24
  8017670:	695c      	ldr	r4, [r3, #20]
  8017672:	e7b6      	b.n	80175e2 <rcl_init+0x17e>
- 8017674:	20009ec8 	.word	0x20009ec8
+ 8017674:	20009ed0 	.word	0x20009ed0
 
 08017678 <rcl_get_localhost_only>:
  8017678:	b510      	push	{r4, lr}
@@ -56316,7 +56318,7 @@ uint8_t *puc;
  8018ed2:	4770      	bx	lr
  8018ed4:	27d4eb2d 	.word	0x27d4eb2d
  8018ed8:	b21642c9 	.word	0xb21642c9
- 8018edc:	20009ecc 	.word	0x20009ecc
+ 8018edc:	20009ed4 	.word	0x20009ed4
 
 08018ee0 <__atomic_store_8>:
  8018ee0:	b4f0      	push	{r4, r5, r6, r7}
@@ -56351,7 +56353,7 @@ uint8_t *puc;
  8018f3a:	4770      	bx	lr
  8018f3c:	27d4eb2d 	.word	0x27d4eb2d
  8018f40:	b21642c9 	.word	0xb21642c9
- 8018f44:	20009ecc 	.word	0x20009ecc
+ 8018f44:	20009ed4 	.word	0x20009ed4
 
 08018f48 <__atomic_exchange_8>:
  8018f48:	e92d 03f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9}
@@ -56389,7 +56391,7 @@ uint8_t *puc;
  8018fae:	4770      	bx	lr
  8018fb0:	27d4eb2d 	.word	0x27d4eb2d
  8018fb4:	b21642c9 	.word	0xb21642c9
- 8018fb8:	20009ecc 	.word	0x20009ecc
+ 8018fb8:	20009ed4 	.word	0x20009ed4
 
 08018fbc <rcutils_is_directory>:
  8018fbc:	2000      	movs	r0, #0
@@ -56969,8 +56971,8 @@ uint8_t *puc;
  80194da:	f888 3820 	strb.w	r3, [r8, #2080]	@ 0x820
  80194de:	b014      	add	sp, #80	@ 0x50
  80194e0:	e8bd 81f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, pc}
- 80194e4:	2000d38c 	.word	0x2000d38c
- 80194e8:	2000a120 	.word	0x2000a120
+ 80194e4:	2000d394 	.word	0x2000d394
+ 80194e8:	2000a128 	.word	0x2000a128
 
 080194ec <on_request>:
  80194ec:	e92d 43f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, lr}
@@ -57024,8 +57026,8 @@ uint8_t *puc;
  8019572:	f889 3820 	strb.w	r3, [r9, #2080]	@ 0x820
  8019576:	b015      	add	sp, #84	@ 0x54
  8019578:	e8bd 83f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, pc}
- 801957c:	2000d37c 	.word	0x2000d37c
- 8019580:	2000a120 	.word	0x2000a120
+ 801957c:	2000d384 	.word	0x2000d384
+ 8019580:	2000a128 	.word	0x2000a128
 
 08019584 <on_reply>:
  8019584:	e92d 43f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, lr}
@@ -57078,8 +57080,8 @@ uint8_t *puc;
  8019608:	b015      	add	sp, #84	@ 0x54
  801960a:	e8bd 83f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, pc}
  801960e:	bf00      	nop
- 8019610:	2000a9b0 	.word	0x2000a9b0
- 8019614:	2000a120 	.word	0x2000a120
+ 8019610:	2000a9b8 	.word	0x2000a9b8
+ 8019614:	2000a128 	.word	0x2000a128
 
 08019618 <get_memory>:
  8019618:	4603      	mov	r3, r0
@@ -57255,9 +57257,9 @@ uint8_t *puc;
  80197a4:	f7f8 f9e8 	bl	8011b78 <rmw_uxrce_fini_topic_memory>
  80197a8:	462c      	mov	r4, r5
  80197aa:	e7e6      	b.n	801977a <create_topic+0x86>
- 80197ac:	2000d2b8 	.word	0x2000d2b8
- 80197b0:	20009f20 	.word	0x20009f20
- 80197b4:	20009ee4 	.word	0x20009ee4
+ 80197ac:	2000d2c0 	.word	0x2000d2c0
+ 80197b0:	20009f28 	.word	0x20009f28
+ 80197b4:	20009eec 	.word	0x20009eec
 
 080197b8 <destroy_topic>:
  80197b8:	b538      	push	{r3, r4, r5, lr}
@@ -57356,7 +57358,7 @@ uint8_t *puc;
  80198aa:	b009      	add	sp, #36	@ 0x24
  80198ac:	e8bd 83f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, pc}
  80198b0:	0802087c 	.word	0x0802087c
- 80198b4:	2000a120 	.word	0x2000a120
+ 80198b4:	2000a128 	.word	0x2000a128
 
 080198b8 <rmw_send_response>:
  80198b8:	b5f0      	push	{r4, r5, r6, r7, lr}
@@ -57493,7 +57495,7 @@ uint8_t *puc;
  80199fe:	b009      	add	sp, #36	@ 0x24
  8019a00:	e8bd 83f0 	ldmia.w	sp!, {r4, r5, r6, r7, r8, r9, pc}
  8019a04:	0802087c 	.word	0x0802087c
- 8019a08:	2000a120 	.word	0x2000a120
+ 8019a08:	2000a128 	.word	0x2000a128
 
 08019a0c <rmw_wait>:
  8019a0c:	e92d 4ff8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
@@ -57778,7 +57780,7 @@ uint8_t *puc;
  8019cfe:	f47f af7c 	bne.w	8019bfa <rmw_wait+0x1ee>
  8019d02:	e7d1      	b.n	8019ca8 <rmw_wait+0x29c>
  8019d04:	000f4240 	.word	0x000f4240
- 8019d08:	2000d2c8 	.word	0x2000d2c8
+ 8019d08:	2000d2d0 	.word	0x2000d2d0
 
 08019d0c <rmw_create_wait_set>:
  8019d0c:	b508      	push	{r3, lr}
@@ -57788,7 +57790,7 @@ uint8_t *puc;
  8019d16:	68c0      	ldr	r0, [r0, #12]
  8019d18:	3010      	adds	r0, #16
  8019d1a:	bd08      	pop	{r3, pc}
- 8019d1c:	2000eaa0 	.word	0x2000eaa0
+ 8019d1c:	2000eaa8 	.word	0x2000eaa8
 
 08019d20 <rmw_destroy_wait_set>:
  8019d20:	b508      	push	{r3, lr}
@@ -57808,7 +57810,7 @@ uint8_t *puc;
  8019d3e:	bd08      	pop	{r3, pc}
  8019d40:	2001      	movs	r0, #1
  8019d42:	bd08      	pop	{r3, pc}
- 8019d44:	2000eaa0 	.word	0x2000eaa0
+ 8019d44:	2000eaa8 	.word	0x2000eaa8
 
 08019d48 <rmw_uros_epoch_nanos>:
  8019d48:	4b05      	ldr	r3, [pc, #20]	@ (8019d60 <rmw_uros_epoch_nanos+0x18>)
@@ -57821,7 +57823,7 @@ uint8_t *puc;
  8019d5a:	2100      	movs	r1, #0
  8019d5c:	4770      	bx	lr
  8019d5e:	bf00      	nop
- 8019d60:	2000d2c8 	.word	0x2000d2c8
+ 8019d60:	2000d2d0 	.word	0x2000d2d0
 
 08019d64 <_MultiArrayDimension__cdr_serialize>:
  8019d64:	b1d0      	cbz	r0, 8019d9c <_MultiArrayDimension__cdr_serialize+0x38>
@@ -57957,7 +57959,7 @@ uint8_t *puc;
 08019e80 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__MultiArrayDimension>:
  8019e80:	4800      	ldr	r0, [pc, #0]	@ (8019e84 <rosidl_typesupport_microxrcedds_c__get_message_type_support_handle__std_msgs__msg__MultiArrayDimension+0x4>)
  8019e82:	4770      	bx	lr
- 8019e84:	20000108 	.word	0x20000108
+ 8019e84:	20000110 	.word	0x20000110
 
 08019e88 <ucdr_serialize_endian_array_char>:
  8019e88:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
@@ -59686,7 +59688,7 @@ uint8_t *puc;
  801ae94:	f8c4 c000 	str.w	ip, [r4]
  801ae98:	b007      	add	sp, #28
  801ae9a:	bdf0      	pop	{r4, r5, r6, r7, pc}
- 801ae9c:	20009f84 	.word	0x20009f84
+ 801ae9c:	20009f8c 	.word	0x20009f8c
 
 0801aea0 <rcl_guard_condition_get_rmw_handle>:
  801aea0:	b110      	cbz	r0, 801aea8 <rcl_guard_condition_get_rmw_handle+0x8>
@@ -59711,7 +59713,7 @@ uint8_t *puc;
  801aec8:	f104 0014 	add.w	r0, r4, #20
  801aecc:	bd38      	pop	{r3, r4, r5, pc}
  801aece:	bf00      	nop
- 801aed0:	2000d2a8 	.word	0x2000d2a8
+ 801aed0:	2000d2b0 	.word	0x2000d2b0
 
 0801aed4 <rmw_destroy_guard_condition>:
  801aed4:	b508      	push	{r3, lr}
@@ -59731,7 +59733,7 @@ uint8_t *puc;
  801aef2:	bd08      	pop	{r3, pc}
  801aef4:	2001      	movs	r0, #1
  801aef6:	bd08      	pop	{r3, pc}
- 801aef8:	2000d2a8 	.word	0x2000d2a8
+ 801aef8:	2000d2b0 	.word	0x2000d2b0
 
 0801aefc <calloc>:
  801aefc:	4b02      	ldr	r3, [pc, #8]	@ (801af08 <calloc+0xc>)
@@ -59739,7 +59741,7 @@ uint8_t *puc;
  801af00:	4601      	mov	r1, r0
  801af02:	6818      	ldr	r0, [r3, #0]
  801af04:	f000 b802 	b.w	801af0c <_calloc_r>
- 801af08:	200002a8 	.word	0x200002a8
+ 801af08:	200002b0 	.word	0x200002b0
 
 0801af0c <_calloc_r>:
  801af0c:	b570      	push	{r4, r5, r6, lr}
@@ -59770,7 +59772,7 @@ uint8_t *puc;
  801af42:	b003      	add	sp, #12
  801af44:	bd00      	pop	{pc}
  801af46:	bf00      	nop
- 801af48:	200002a8 	.word	0x200002a8
+ 801af48:	200002b0 	.word	0x200002b0
 
 0801af4c <_findenv_r>:
  801af4c:	e92d 4ff8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, sl, fp, lr}
@@ -59815,7 +59817,7 @@ uint8_t *puc;
  801afba:	1c68      	adds	r0, r5, #1
  801afbc:	e7dd      	b.n	801af7a <_findenv_r+0x2e>
  801afbe:	bf00      	nop
- 801afc0:	20000010 	.word	0x20000010
+ 801afc0:	20000018 	.word	0x20000018
 
 0801afc4 <malloc>:
  801afc4:	4b02      	ldr	r3, [pc, #8]	@ (801afd0 <malloc+0xc>)
@@ -59823,7 +59825,7 @@ uint8_t *puc;
  801afc8:	6818      	ldr	r0, [r3, #0]
  801afca:	f000 b82d 	b.w	801b028 <_malloc_r>
  801afce:	bf00      	nop
- 801afd0:	200002a8 	.word	0x200002a8
+ 801afd0:	200002b0 	.word	0x200002b0
 
 0801afd4 <free>:
  801afd4:	4b02      	ldr	r3, [pc, #8]	@ (801afe0 <free+0xc>)
@@ -59831,7 +59833,7 @@ uint8_t *puc;
  801afd8:	6818      	ldr	r0, [r3, #0]
  801afda:	f003 b925 	b.w	801e228 <_free_r>
  801afde:	bf00      	nop
- 801afe0:	200002a8 	.word	0x200002a8
+ 801afe0:	200002b0 	.word	0x200002b0
 
 0801afe4 <sbrk_aligned>:
  801afe4:	b570      	push	{r4, r5, r6, lr}
@@ -59861,7 +59863,7 @@ uint8_t *puc;
  801b01e:	d1f2      	bne.n	801b006 <sbrk_aligned+0x22>
  801b020:	e7ef      	b.n	801b002 <sbrk_aligned+0x1e>
  801b022:	bf00      	nop
- 801b024:	20009f98 	.word	0x20009f98
+ 801b024:	20009fa0 	.word	0x20009fa0
 
 0801b028 <_malloc_r>:
  801b028:	e92d 43f8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, lr}
@@ -59971,19 +59973,19 @@ uint8_t *puc;
  801b11e:	6005      	str	r5, [r0, #0]
  801b120:	e7d6      	b.n	801b0d0 <_malloc_r+0xa8>
  801b122:	bf00      	nop
- 801b124:	20009f9c 	.word	0x20009f9c
+ 801b124:	20009fa4 	.word	0x20009fa4
 
 0801b128 <__malloc_lock>:
  801b128:	4801      	ldr	r0, [pc, #4]	@ (801b130 <__malloc_lock+0x8>)
  801b12a:	f002 b9c6 	b.w	801d4ba <__retarget_lock_acquire_recursive>
  801b12e:	bf00      	nop
- 801b130:	2000a0e1 	.word	0x2000a0e1
+ 801b130:	2000a0e9 	.word	0x2000a0e9
 
 0801b134 <__malloc_unlock>:
  801b134:	4801      	ldr	r0, [pc, #4]	@ (801b13c <__malloc_unlock+0x8>)
  801b136:	f002 b9c1 	b.w	801d4bc <__retarget_lock_release_recursive>
  801b13a:	bf00      	nop
- 801b13c:	2000a0e1 	.word	0x2000a0e1
+ 801b13c:	2000a0e9 	.word	0x2000a0e9
 
 0801b140 <srand>:
  801b140:	b538      	push	{r3, r4, r5, lr}
@@ -60016,7 +60018,7 @@ uint8_t *puc;
  801b17e:	6153      	str	r3, [r2, #20]
  801b180:	bd38      	pop	{r3, r4, r5, pc}
  801b182:	bf00      	nop
- 801b184:	200002a8 	.word	0x200002a8
+ 801b184:	200002b0 	.word	0x200002b0
  801b188:	08020888 	.word	0x08020888
  801b18c:	0802089f 	.word	0x0802089f
  801b190:	abcd330e 	.word	0xabcd330e
@@ -60061,7 +60063,7 @@ uint8_t *puc;
  801b1f0:	f020 4000 	bic.w	r0, r0, #2147483648	@ 0x80000000
  801b1f4:	bd10      	pop	{r4, pc}
  801b1f6:	bf00      	nop
- 801b1f8:	200002a8 	.word	0x200002a8
+ 801b1f8:	200002b0 	.word	0x200002b0
  801b1fc:	08020888 	.word	0x08020888
  801b200:	0802089f 	.word	0x0802089f
  801b204:	abcd330e 	.word	0xabcd330e
@@ -60076,7 +60078,7 @@ uint8_t *puc;
  801b21c:	4601      	mov	r1, r0
  801b21e:	6818      	ldr	r0, [r3, #0]
  801b220:	f000 b802 	b.w	801b228 <_realloc_r>
- 801b224:	200002a8 	.word	0x200002a8
+ 801b224:	200002b0 	.word	0x200002b0
 
 0801b228 <_realloc_r>:
  801b228:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
@@ -61306,7 +61308,7 @@ uint8_t *puc;
  801be78:	4b01      	ldr	r3, [pc, #4]	@ (801be80 <_strtod_r+0x8>)
  801be7a:	f7ff ba21 	b.w	801b2c0 <_strtod_l>
  801be7e:	bf00      	nop
- 801be80:	2000013c 	.word	0x2000013c
+ 801be80:	20000144 	.word	0x20000144
 
 0801be84 <strtof>:
  801be84:	e92d 41f0 	stmdb	sp!, {r4, r5, r6, r7, r8, lr}
@@ -61368,12 +61370,12 @@ uint8_t *puc;
  801bf2e:	2222      	movs	r2, #34	@ 0x22
  801bf30:	601a      	str	r2, [r3, #0]
  801bf32:	e7c4      	b.n	801bebe <strtof+0x3a>
- 801bf34:	2000013c 	.word	0x2000013c
+ 801bf34:	20000144 	.word	0x20000144
  801bf38:	08020975 	.word	0x08020975
  801bf3c:	7f7fffff 	.word	0x7f7fffff
  801bf40:	7fefffff 	.word	0x7fefffff
  801bf44:	7ff00000 	.word	0x7ff00000
- 801bf48:	200002a8 	.word	0x200002a8
+ 801bf48:	200002b0 	.word	0x200002b0
 
 0801bf4c <_strtoul_l.isra.0>:
  801bf4c:	e92d 43f0 	stmdb	sp!, {r4, r5, r6, r7, r8, r9, lr}
@@ -61473,7 +61475,7 @@ uint8_t *puc;
  801c030:	6800      	ldr	r0, [r0, #0]
  801c032:	f7ff bf8b 	b.w	801bf4c <_strtoul_l.isra.0>
  801c036:	bf00      	nop
- 801c038:	200002a8 	.word	0x200002a8
+ 801c038:	200002b0 	.word	0x200002b0
 
 0801c03c <__cvt>:
  801c03c:	e92d 47ff 	stmdb	sp!, {r0, r1, r2, r3, r4, r5, r6, r7, r8, r9, sl, lr}
@@ -62819,7 +62821,7 @@ uint8_t *puc;
  801cd68:	0801d047 	.word	0x0801d047
  801cd6c:	0801d07f 	.word	0x0801d07f
  801cd70:	0801d0a5 	.word	0x0801d0a5
- 801cd74:	20009fa0 	.word	0x20009fa0
+ 801cd74:	20009fa8 	.word	0x20009fa8
 
 0801cd78 <stdio_exit_handler>:
  801cd78:	4a02      	ldr	r2, [pc, #8]	@ (801cd84 <stdio_exit_handler+0xc>)
@@ -62827,9 +62829,9 @@ uint8_t *puc;
  801cd7c:	4803      	ldr	r0, [pc, #12]	@ (801cd8c <stdio_exit_handler+0x14>)
  801cd7e:	f000 b86b 	b.w	801ce58 <_fwalk_sglue>
  801cd82:	bf00      	nop
- 801cd84:	20000130 	.word	0x20000130
+ 801cd84:	20000138 	.word	0x20000138
  801cd88:	0801fa1d 	.word	0x0801fa1d
- 801cd8c:	200002ac 	.word	0x200002ac
+ 801cd8c:	200002b4 	.word	0x200002b4
 
 0801cd90 <cleanup_stdio>:
  801cd90:	6841      	ldr	r1, [r0, #4]
@@ -62854,9 +62856,9 @@ uint8_t *puc;
  801cdbc:	f002 be2e 	b.w	801fa1c <_fflush_r>
  801cdc0:	bd10      	pop	{r4, pc}
  801cdc2:	bf00      	nop
- 801cdc4:	20009fa0 	.word	0x20009fa0
- 801cdc8:	2000a008 	.word	0x2000a008
- 801cdcc:	2000a070 	.word	0x2000a070
+ 801cdc4:	20009fa8 	.word	0x20009fa8
+ 801cdc8:	2000a010 	.word	0x2000a010
+ 801cdcc:	2000a078 	.word	0x2000a078
 
 0801cdd0 <global_stdio_init.part.0>:
  801cdd0:	4b0c      	ldr	r3, [pc, #48]	@ (801ce04 <global_stdio_init.part.0+0x34>)
@@ -62879,21 +62881,21 @@ uint8_t *puc;
  801cdfc:	2112      	movs	r1, #18
  801cdfe:	f7ff bf85 	b.w	801cd0c <std>
  801ce02:	bf00      	nop
- 801ce04:	2000a0d8 	.word	0x2000a0d8
+ 801ce04:	2000a0e0 	.word	0x2000a0e0
  801ce08:	0801cd79 	.word	0x0801cd79
- 801ce0c:	20009fa0 	.word	0x20009fa0
+ 801ce0c:	20009fa8 	.word	0x20009fa8
 
 0801ce10 <__sfp_lock_acquire>:
  801ce10:	4801      	ldr	r0, [pc, #4]	@ (801ce18 <__sfp_lock_acquire+0x8>)
  801ce12:	f000 bb52 	b.w	801d4ba <__retarget_lock_acquire_recursive>
  801ce16:	bf00      	nop
- 801ce18:	2000a0e2 	.word	0x2000a0e2
+ 801ce18:	2000a0ea 	.word	0x2000a0ea
 
 0801ce1c <__sfp_lock_release>:
  801ce1c:	4801      	ldr	r0, [pc, #4]	@ (801ce24 <__sfp_lock_release+0x8>)
  801ce1e:	f000 bb4d 	b.w	801d4bc <__retarget_lock_release_recursive>
  801ce22:	bf00      	nop
- 801ce24:	2000a0e2 	.word	0x2000a0e2
+ 801ce24:	2000a0ea 	.word	0x2000a0ea
 
 0801ce28 <__sinit>:
  801ce28:	b510      	push	{r4, lr}
@@ -62913,7 +62915,7 @@ uint8_t *puc;
  801ce4c:	e7f2      	b.n	801ce34 <__sinit+0xc>
  801ce4e:	bf00      	nop
  801ce50:	0801cd91 	.word	0x0801cd91
- 801ce54:	2000a0d8 	.word	0x2000a0d8
+ 801ce54:	2000a0e0 	.word	0x2000a0e0
 
 0801ce58 <_fwalk_sglue>:
  801ce58:	e92d 43f8 	stmdb	sp!, {r3, r4, r5, r6, r7, r8, r9, lr}
@@ -62956,7 +62958,7 @@ uint8_t *puc;
  801ceac:	f85d eb04 	ldr.w	lr, [sp], #4
  801ceb0:	b004      	add	sp, #16
  801ceb2:	4770      	bx	lr
- 801ceb4:	200002a8 	.word	0x200002a8
+ 801ceb4:	200002b0 	.word	0x200002b0
 
 0801ceb8 <_puts_r>:
  801ceb8:	6a03      	ldr	r3, [r0, #32]
@@ -63044,7 +63046,7 @@ uint8_t *puc;
  801cf68:	6818      	ldr	r0, [r3, #0]
  801cf6a:	f7ff bfa5 	b.w	801ceb8 <_puts_r>
  801cf6e:	bf00      	nop
- 801cf70:	200002a8 	.word	0x200002a8
+ 801cf70:	200002b0 	.word	0x200002b0
 
 0801cf74 <sniprintf>:
  801cf74:	b40c      	push	{r2, r3}
@@ -63090,7 +63092,7 @@ uint8_t *puc;
  801cfd6:	2200      	movs	r2, #0
  801cfd8:	701a      	strb	r2, [r3, #0]
  801cfda:	e7d6      	b.n	801cf8a <sniprintf+0x16>
- 801cfdc:	200002a8 	.word	0x200002a8
+ 801cfdc:	200002b0 	.word	0x200002b0
 
 0801cfe0 <siprintf>:
  801cfe0:	b40e      	push	{r1, r2, r3}
@@ -63119,7 +63121,7 @@ uint8_t *puc;
  801d016:	b003      	add	sp, #12
  801d018:	4770      	bx	lr
  801d01a:	bf00      	nop
- 801d01c:	200002a8 	.word	0x200002a8
+ 801d01c:	200002b0 	.word	0x200002b0
  801d020:	ffff0208 	.word	0xffff0208
 
 0801d024 <__sread>:
@@ -63233,7 +63235,7 @@ uint8_t *puc;
  801d11a:	b003      	add	sp, #12
  801d11c:	bd00      	pop	{pc}
  801d11e:	bf00      	nop
- 801d120:	200002a8 	.word	0x200002a8
+ 801d120:	200002b0 	.word	0x200002b0
 
 0801d124 <__swbuf_r>:
  801d124:	b5f8      	push	{r3, r4, r5, r6, r7, lr}
@@ -63364,7 +63366,7 @@ uint8_t *puc;
  801d23e:	2000      	movs	r0, #0
  801d240:	e7f7      	b.n	801d232 <__swsetup_r+0x92>
  801d242:	bf00      	nop
- 801d244:	200002a8 	.word	0x200002a8
+ 801d244:	200002b0 	.word	0x200002b0
 
 0801d248 <memmove>:
  801d248:	4288      	cmp	r0, r1
@@ -63454,7 +63456,7 @@ uint8_t *puc;
 0801d2f4 <_localeconv_r>:
  801d2f4:	4800      	ldr	r0, [pc, #0]	@ (801d2f8 <_localeconv_r+0x4>)
  801d2f6:	4770      	bx	lr
- 801d2f8:	2000022c 	.word	0x2000022c
+ 801d2f8:	20000234 	.word	0x20000234
 
 0801d2fc <_close_r>:
  801d2fc:	b538      	push	{r3, r4, r5, lr}
@@ -63470,7 +63472,7 @@ uint8_t *puc;
  801d312:	b103      	cbz	r3, 801d316 <_close_r+0x1a>
  801d314:	6023      	str	r3, [r4, #0]
  801d316:	bd38      	pop	{r3, r4, r5, pc}
- 801d318:	2000a0dc 	.word	0x2000a0dc
+ 801d318:	2000a0e4 	.word	0x2000a0e4
 
 0801d31c <_reclaim_reent>:
  801d31c:	4b2d      	ldr	r3, [pc, #180]	@ (801d3d4 <_reclaim_reent+0xb8>)
@@ -63552,7 +63554,7 @@ uint8_t *puc;
  801d3ce:	4718      	bx	r3
  801d3d0:	bd70      	pop	{r4, r5, r6, pc}
  801d3d2:	bf00      	nop
- 801d3d4:	200002a8 	.word	0x200002a8
+ 801d3d4:	200002b0 	.word	0x200002b0
 
 0801d3d8 <_lseek_r>:
  801d3d8:	b538      	push	{r3, r4, r5, lr}
@@ -63570,7 +63572,7 @@ uint8_t *puc;
  801d3f2:	b103      	cbz	r3, 801d3f6 <_lseek_r+0x1e>
  801d3f4:	6023      	str	r3, [r4, #0]
  801d3f6:	bd38      	pop	{r3, r4, r5, pc}
- 801d3f8:	2000a0dc 	.word	0x2000a0dc
+ 801d3f8:	2000a0e4 	.word	0x2000a0e4
 
 0801d3fc <_read_r>:
  801d3fc:	b538      	push	{r3, r4, r5, lr}
@@ -63588,7 +63590,7 @@ uint8_t *puc;
  801d416:	b103      	cbz	r3, 801d41a <_read_r+0x1e>
  801d418:	6023      	str	r3, [r4, #0]
  801d41a:	bd38      	pop	{r3, r4, r5, pc}
- 801d41c:	2000a0dc 	.word	0x2000a0dc
+ 801d41c:	2000a0e4 	.word	0x2000a0e4
 
 0801d420 <_sbrk_r>:
  801d420:	b538      	push	{r3, r4, r5, lr}
@@ -63604,7 +63606,7 @@ uint8_t *puc;
  801d436:	b103      	cbz	r3, 801d43a <_sbrk_r+0x1a>
  801d438:	6023      	str	r3, [r4, #0]
  801d43a:	bd38      	pop	{r3, r4, r5, pc}
- 801d43c:	2000a0dc 	.word	0x2000a0dc
+ 801d43c:	2000a0e4 	.word	0x2000a0e4
 
 0801d440 <_write_r>:
  801d440:	b538      	push	{r3, r4, r5, lr}
@@ -63622,14 +63624,14 @@ uint8_t *puc;
  801d45a:	b103      	cbz	r3, 801d45e <_write_r+0x1e>
  801d45c:	6023      	str	r3, [r4, #0]
  801d45e:	bd38      	pop	{r3, r4, r5, pc}
- 801d460:	2000a0dc 	.word	0x2000a0dc
+ 801d460:	2000a0e4 	.word	0x2000a0e4
 
 0801d464 <__errno>:
  801d464:	4b01      	ldr	r3, [pc, #4]	@ (801d46c <__errno+0x8>)
  801d466:	6818      	ldr	r0, [r3, #0]
  801d468:	4770      	bx	lr
  801d46a:	bf00      	nop
- 801d46c:	200002a8 	.word	0x200002a8
+ 801d46c:	200002b0 	.word	0x200002b0
 
 0801d470 <__libc_init_array>:
  801d470:	b570      	push	{r4, r5, r6, lr}
@@ -63728,7 +63730,7 @@ uint8_t *puc;
  801d532:	461c      	mov	r4, r3
  801d534:	e7f3      	b.n	801d51e <__assert_func+0x12>
  801d536:	bf00      	nop
- 801d538:	200002a8 	.word	0x200002a8
+ 801d538:	200002b0 	.word	0x200002b0
  801d53c:	0802093a 	.word	0x0802093a
  801d540:	08020947 	.word	0x08020947
  801d544:	08020975 	.word	0x08020975
@@ -65013,13 +65015,13 @@ uint8_t *puc;
  801e210:	4801      	ldr	r0, [pc, #4]	@ (801e218 <__env_lock+0x8>)
  801e212:	f7ff b952 	b.w	801d4ba <__retarget_lock_acquire_recursive>
  801e216:	bf00      	nop
- 801e218:	2000a0e0 	.word	0x2000a0e0
+ 801e218:	2000a0e8 	.word	0x2000a0e8
 
 0801e21c <__env_unlock>:
  801e21c:	4801      	ldr	r0, [pc, #4]	@ (801e224 <__env_unlock+0x8>)
  801e21e:	f7ff b94d 	b.w	801d4bc <__retarget_lock_release_recursive>
  801e222:	bf00      	nop
- 801e224:	2000a0e0 	.word	0x2000a0e0
+ 801e224:	2000a0e8 	.word	0x2000a0e8
 
 0801e228 <_free_r>:
  801e228:	b538      	push	{r3, r4, r5, lr}
@@ -65090,7 +65092,7 @@ uint8_t *puc;
  801e2b2:	e7ca      	b.n	801e24a <_free_r+0x22>
  801e2b4:	bd38      	pop	{r3, r4, r5, pc}
  801e2b6:	bf00      	nop
- 801e2b8:	20009f9c 	.word	0x20009f9c
+ 801e2b8:	20009fa4 	.word	0x20009fa4
 
 0801e2bc <rshift>:
  801e2bc:	6903      	ldr	r3, [r0, #16]
@@ -67587,7 +67589,7 @@ uint8_t *puc;
  801fa84:	f85d eb04 	ldr.w	lr, [sp], #4
  801fa88:	b003      	add	sp, #12
  801fa8a:	4770      	bx	lr
- 801fa8c:	200002a8 	.word	0x200002a8
+ 801fa8c:	200002b0 	.word	0x200002b0
 
 0801fa90 <__swhatbuf_r>:
  801fa90:	b570      	push	{r4, r5, r6, lr}
@@ -67685,7 +67687,7 @@ uint8_t *puc;
  801fb66:	6023      	str	r3, [r4, #0]
  801fb68:	bd38      	pop	{r3, r4, r5, pc}
  801fb6a:	bf00      	nop
- 801fb6c:	2000a0dc 	.word	0x2000a0dc
+ 801fb6c:	2000a0e4 	.word	0x2000a0e4
 
 0801fb70 <_isatty_r>:
  801fb70:	b538      	push	{r3, r4, r5, lr}
@@ -67701,7 +67703,7 @@ uint8_t *puc;
  801fb86:	b103      	cbz	r3, 801fb8a <_isatty_r+0x1a>
  801fb88:	6023      	str	r3, [r4, #0]
  801fb8a:	bd38      	pop	{r3, r4, r5, pc}
- 801fb8c:	2000a0dc 	.word	0x2000a0dc
+ 801fb8c:	2000a0e4 	.word	0x2000a0e4
 
 0801fb90 <abort>:
  801fb90:	b508      	push	{r3, lr}
@@ -67753,7 +67755,7 @@ uint8_t *puc;
  801fbf4:	6818      	ldr	r0, [r3, #0]
  801fbf6:	f7ff bfd2 	b.w	801fb9e <_raise_r>
  801fbfa:	bf00      	nop
- 801fbfc:	200002a8 	.word	0x200002a8
+ 801fbfc:	200002b0 	.word	0x200002b0
 
 0801fc00 <_kill_r>:
  801fc00:	b538      	push	{r3, r4, r5, lr}
@@ -67771,7 +67773,7 @@ uint8_t *puc;
  801fc1a:	6023      	str	r3, [r4, #0]
  801fc1c:	bd38      	pop	{r3, r4, r5, pc}
  801fc1e:	bf00      	nop
- 801fc20:	2000a0dc 	.word	0x2000a0dc
+ 801fc20:	2000a0e4 	.word	0x2000a0e4
 
 0801fc24 <_getpid_r>:
  801fc24:	f7e5 ba8a 	b.w	800513c <_getpid>

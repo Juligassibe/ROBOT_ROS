@@ -19,7 +19,7 @@
 //################################################
 //################################################
 // PARAMETRE A MODIFIER EN FONCTION DU N° ROBOT
-#define ROS_DOMAIN_ID 10
+#define ROS_DOMAIN_ID 6
 //################################################
 extern UART_HandleTypeDef huart1;
 extern UART_HandleTypeDef huart2;
@@ -274,7 +274,7 @@ void microros_deallocate(void * pointer, void * state);
 void * microros_reallocate(void * pointer, size_t size, void * state);
 void * microros_zero_allocate(size_t number_of_elements, size_t size_of_element, void * state);
 
-int32_t cmd_max_speed = 0;
+int32_t cmd_max_speed = 50 * R;
 volatile move_dir_e cmd_dir = DIR_STOP;
 
 static void update_wheel_setpoints(void)
@@ -488,7 +488,7 @@ void microros_task(void *argument)
 	ROSIDL_GET_MSG_TYPE_SUPPORT(std_msgs, msg, Int32), "/command/mode");
 
   if (rc != RCL_RET_OK) {
-  	printf("Error sub_node: %d\r\n", (int)rc);
+  	printf("Error sub_mode: %d\r\n", (int)rc);
   }
 
   vTaskDelay(pdMS_TO_TICKS(1));

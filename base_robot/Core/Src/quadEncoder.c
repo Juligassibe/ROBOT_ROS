@@ -64,7 +64,7 @@ void quadEncoder_Init(void)
 	//--------------------------------------------------
 	// TIMER 2
 	//--------------------------------------------------
-	TimEncoderHandleLeft.Instance = TIM2;
+	TimEncoderHandleLeft.Instance = TIM1;
 	TimEncoderHandleLeft.Init.Prescaler = 0;
 	TimEncoderHandleLeft.Init.CounterMode = TIM_COUNTERMODE_UP;
 	TimEncoderHandleLeft.Init.Period = COUNT_PER_ROUND*4;
@@ -90,7 +90,7 @@ void quadEncoder_Init(void)
 	//--------------------------------------------------
 	// TIMER 1
 	//--------------------------------------------------
-	TimEncoderHandleRight.Instance = TIM1;
+	TimEncoderHandleRight.Instance = TIM2;
 	TimEncoderHandleRight.Init.Prescaler = 0;
 	TimEncoderHandleRight.Init.CounterMode = TIM_COUNTERMODE_UP;
 	TimEncoderHandleRight.Init.Period = COUNT_PER_ROUND*4;

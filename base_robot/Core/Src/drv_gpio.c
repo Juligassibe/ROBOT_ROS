@@ -43,7 +43,7 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 {
 	switch(GPIO_Pin)
 	{
-	case GPIO_PIN_0 :
+	case GPIO_PIN_10 :
 		quadEncoder_CallbackIndexL();
 					break;
 
@@ -54,7 +54,7 @@ void HAL_GPIO_EXTI_Callback(uint16_t GPIO_Pin)
 	case GPIO_PIN_3:
 					break;
 
-	case GPIO_PIN_10:
+	case GPIO_PIN_0:
 		quadEncoder_CallbackIndexR();
 					break;
 

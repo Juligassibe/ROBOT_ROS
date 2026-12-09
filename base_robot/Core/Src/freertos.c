@@ -75,7 +75,7 @@ volatile int16_t cons_speedR = 0;
 // Element 0 IR gauche, element 1 IR droite
 int distancesIR[2] = {0};
 uint16_t distanceVL53 = 0;
-volatile int stop_distances[3] = {1500, 1500, 200};
+volatile int stop_distances[3] = {800, 800, 250};
 volatile modes_e mode = MANUEL;
 volatile int32_t obstacles = 0;
 
@@ -101,44 +101,46 @@ static void apply_collision_filter(int16_t *speedL_cmd, int16_t *speedR_cmd);
 void init_tasks(void) {
 	//xTaskCreate(task_pwm, ( const portCHAR * ) "task_pwm", 256 /* stack size */, NULL,  23, NULL);
 	//xTaskCreate(task_sample_w, ( const portCHAR * ) "task_speed", 256 /* stack size */, NULL,  20, NULL);
-	BaseType_t ret = xTaskCreate(task_controle, ( const portCHAR * ) "Controle", 192 /* stack size */, NULL,  26, NULL);
+
+	BaseType_t ret = xTaskCreate(task_controle, ( const portCHAR * ) "Controle", 192 , NULL,  26, NULL);
 
 	if (ret != pdPASS) {
 		printf("Error tache controle: %ld\r\n", ret);
 	}
 
-	ret = xTaskCreate(task_captIR, ( const portCHAR * ) "Capteur IR", 128 /* stack size */, NULL,  21, NULL);
+	ret = xTaskCreate(task_captIR, ( const portCHAR * ) "Capteur IR", 128 , NULL,  21, NULL);
 
 	if (ret != pdPASS) {
 		printf("Error tache IR: %ld\r\n", ret);
 	}
 
-	ret = xTaskCreate(task_vl53, ( const portCHAR * ) "Capteur VL53", 192 /* stack size */, NULL,  21, NULL);
+	ret = xTaskCreate(task_vl53, ( const portCHAR * ) "Capteur VL53", 192 , NULL,  21, NULL);
 
 	if (ret != pdPASS) {
 		printf("Error tache VL53: %ld\r\n", ret);
 	}
-	ret = xTaskCreate(task_EcranLCD, ( const portCHAR * ) "Ecran", 192 /* stack size */, NULL,  20, NULL);
+	ret = xTaskCreate(task_EcranLCD, ( const portCHAR * ) "Ecran", 192 , NULL,  20, NULL);
 
 	if (ret != pdPASS) {
 		printf("Error tache ecran: %ld\r\n", ret);
 	}
+
 }
 
 static void task_pwm(void *pvParameters) {
-	int16_t duty = 0;
-	message_t received = {0};
+	int16_t duty = 50;
 
 	while (1) {
-		//xQueueReceive(qh, &received, portMAX_DELAY);
+		motorLeft_SetDuty(duty);
+		motorRight_SetDuty(200-duty);
 
-		duty = received.data;
-
-		if (received.command == 'L'  || received.command == 'l') {
-			motorLeft_SetDuty(duty+100);
-		} else if (received.command == 'R' || received.command == 'r') {
-			motorRight_SetDuty(duty+100);
+		if (duty == 150) {
+			duty = 0;
+		} else {
+			duty += 10;
 		}
+
+		vTaskDelay(pdMS_TO_TICKS(2000));
 	}
 }
 
